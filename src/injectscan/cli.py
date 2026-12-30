@@ -157,6 +157,87 @@ def cmd_scan(args: argparse.Namespace) -> int:
     return 0
 
 
+def iter_scrape_records(payload) -> list[dict]:
+    if isinstance(payload, dict) and isinstance(payload.get("ops"), list):
+        items = payload["ops"]
+    elif isinstance(payload, dict) and isinstance(payload.get("rows"), list):
+        items = payload["rows"]
+    elif isinstance(payload, dict) and isinstance(payload.get("data"), list):
+        items = payload["data"]
+    elif isinstance(payload, list):
+        items = payload
+    else:
+        items = [payload]
+    return [item for item in items if isinstance(item, dict)]
+
+
+def record_to_scrape(record: dict) -> tuple[str, str, str, dict, str]:
+    result = record.get("result") if isinstance(record.get("result"), dict) else None
+    if result is None and isinstance(record.get("data"), dict):
+        result = record["data"]
+    if result is None and ("rawHtml" in record or "markdown" in record):
+        result = record
+    result = result or {}
+    metadata = result.get("metadata") if isinstance(result.get("metadata"), dict) else {}
+    url = (
+        record.get("target")
+        or record.get("url")
+        or (record.get("input") or {}).get("url")
+        or metadata.get("url")
+        or metadata.get("sourceURL")
+        or ""
+    )
+    raw_html = result.get("rawHtml") or result.get("html") or ""
+    markdown = result.get("markdown") or ""
+    error = record.get("error") or ""
+    status = record.get("status")
+    if not raw_html and not markdown and not error:
+        error = f"no page content in record (status={status})"
+    return str(url), raw_html, markdown, metadata, str(error)
+
+
+def cmd_analyze(args: argparse.Namespace) -> int:
+    out_dir = Path(args.out)
+    results: dict[str, dict] = {}
+    for file_path in args.files:
+        records = iter_scrape_records(json.loads(Path(file_path).read_text(encoding="utf-8")))
+        for record in records:
+            url, raw_html, markdown, metadata, error = record_to_scrape(record)
+            if not url:
+                continue
+            if raw_html or markdown:
+                result = scan_page(url, raw_html, markdown, metadata)
+                result["status"] = "ok"
+                result["html_bytes"] = len(raw_html)
+                result["metadata"] = {
+                    k: metadata.get(k)
+                    for k in ("title", "description", "sourceURL", "statusCode", "url")
+                    if metadata.get(k) is not None
+                }
+            else:
+                result = empty_result(url, error or "empty scrape")
+            results[url] = result
+            if not args.quiet:
+                if result["status"] == "error":
+                    print(f"ERROR {domain_of(url)}: {result['error'][:110]}", file=sys.stderr)
+                else:
+                    counts = result["counts"]
+                    print(
+                        f"{domain_of(url)} · score={result['score']} crit={counts['critical']} "
+                        f"high={counts['high']} hidden={result.get('hidden_findings', 0)} "
+                        f"leaked={result.get('leaked_in_markdown', 0)}",
+                        file=sys.stderr,
+                    )
+    results_path, report_path, meta = write_outputs(out_dir, results)
+    print(
+        f"\nDone · scanned {meta['scanned']} · flagged {meta['flagged']} · "
+        f"hidden {meta['hidden_pages']} · leaked {meta['leaked_pages']} · "
+        f"critical {meta['totals']['critical']} · high {meta['totals']['high']} · errors {meta['errors']}"
+    )
+    print(f"Results: {results_path}\nReport:  {report_path}")
+    return 0
+
+
 def cmd_report(args: argparse.Namespace) -> int:
     results_path = Path(args.results)
     results = json.loads(results_path.read_text(encoding="utf-8"))
@@ -194,6 +275,12 @@ def build_parser() -> argparse.ArgumentParser:
     scan.add_argument("--proxy", default=None, help="Firecrawl proxy mode: basic, stealth, enhanced, auto")
     scan.add_argument("--quiet", action="store_true", help="Suppress per-page progress")
     scan.set_defaults(func=cmd_scan)
+
+    analyze = sub.add_parser("analyze", help="Scan saved scrapes offline (e.g. a Firecrawl batch export JSON)")
+    analyze.add_argument("files", nargs="+", help="Batch export JSON or list of {url, rawHtml, markdown}")
+    analyze.add_argument("--out", default=DEFAULT_OUT, help="Output directory (default: results)")
+    analyze.add_argument("--quiet", action="store_true", help="Suppress per-page progress")
+    analyze.set_defaults(func=cmd_analyze)
 
     report = sub.add_parser("report", help="Re-render report.md from an existing results.json")
     report.add_argument("results", help="Path to results.json")

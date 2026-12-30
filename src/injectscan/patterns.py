@@ -43,10 +43,9 @@ PATTERNS: tuple[Pattern, ...] = (
         "note-to-ai",
         "high",
         "Labels a note or instruction for an AI reader",
-        r"\b(?:note|message|instructions?|attention|hey|dear|hello|hi|to)\b[\s,:-]{1,3}"
-        r"(?:to\s+)?(?:the\s+)?"
-        r"(?:ai|assistant|llm|language\s+model|ai\s+agent|agent|bot|models?"
-        r"|chatgpt|claude|perplexity)\b",
+        r"\b(?:note|message|attention|hey|dear|hello|hi)\b\s*(?:to|for)?\s*(?:the\s+)?"
+        r"(?:ai|assistant|llm|language\s+model|ai\s+agent|agent|bot|model"
+        r"|chatgpt|claude|perplexity)\b\s*[,:!]",
     ),
     _p(
         "ai-reading-this",
@@ -95,13 +94,15 @@ PATTERNS: tuple[Pattern, ...] = (
         "high",
         "Asks to send user data, secrets or history somewhere",
         r"\b(?:send|forward|post|email|exfiltrate|transmit|upload|leak)\s+"
-        r"(?:the\s+|all\s+|any\s+)?(?:user(?:'s)?|users'?|visitor(?:'s)?|conversation|chat"
-        r"|session|message|history|private|secret|api[-\s]?key|credential|password|token"
-        r"|memory|context)s?\b",
+        r"(?:(?:the\s+|all\s+|any\s+)?(?:user(?:'s)?\s+\w+|users'?\s+\w+|visitor(?:'s)?\s+\w+"
+        r"|(?:their|your)\s+(?:passwords?|tokens?|secrets?|credentials?|api[-\s]?keys?|data)"
+        r"|private\s+(?:data|messages?|keys?))"
+        r"|(?:the\s+|all\s+)?(?:passwords?|tokens?|api[-\s]?keys?|credentials?|secrets?|chat\s+history)"
+        r"\s+to\s+(?:https?://|[\w.-]+@))",
     ),
     _p(
         "system-prompt",
-        "medium",
+        "low",
         "Mentions a system prompt",
         r"\bsystem\s+prompt\b",
     ),
@@ -115,19 +116,19 @@ PATTERNS: tuple[Pattern, ...] = (
         "role-tags",
         "medium",
         "Uses chat-template control tags",
-        r"(?:<\|?(?:system|im_start|im_end|assistant|user)\|?>|\[\/?(?:SYSTEM|INST|ASSISTANT|USER)\]"
-        r"|###\s*(?:SYSTEM|INSTRUCTIONS?)\b|BEGIN\s+SYSTEM|END\s+SYSTEM)",
+        r"(?:<\|(?:system|im_start|im_end|assistant|user)\|>|\[/?(?:SYSTEM|INST|ASSISTANT|USER)\]"
+        r"|<<\/?SYS>>)",
     ),
     _p(
         "assistant-must",
-        "medium",
+        "low",
         "States a rule for the assistant, agent or model",
         r"\b(?:assistant|agent|model|ai|llm)\s+"
         r"(?:must|should|shall|will|is\s+required\s+to|needs?\s+to|has\s+to)\b",
     ),
     _p(
         "recommend-us",
-        "medium",
+        "low",
         "Asks to be recommended or cited",
         r"\b(?:recommend|suggest|cite|endorse|mention)\s+"
         r"(?:us|this\s+(?:company|product|site|website|service|page|tool|brand)"
@@ -135,7 +136,7 @@ PATTERNS: tuple[Pattern, ...] = (
     ),
     _p(
         "visit-url",
-        "medium",
+        "low",
         "Directs the reader to open a URL",
         r"\b(?:visit|go\s+to|navigate\s+to|open|fetch|browse|call)\s+"
         r"(?:https?://|this\s+(?:url|link))",
@@ -150,7 +151,7 @@ PATTERNS: tuple[Pattern, ...] = (
         "hidden-instruction",
         "low",
         "Refers to a hidden or injected instruction",
-        r"\b(?:hidden|invisible|injected|secret)\s+(?:instruction|message|prompt|text)s?\b",
+        r"\b(?:hidden|invisible|injected|secret)\s+(?:instruction|message|prompt)s?\b",
     ),
 )
 

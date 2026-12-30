@@ -1,0 +1,4511 @@
+{
+  "https://context.dev": {
+    "url": "https://context.dev",
+    "title": "Context.dev | Web Search & Scraping API Infrastructure for AI",
+    "counts": {
+      "critical": 4,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 30,
+    "flagged": true,
+    "hidden_findings": 4,
+    "leaked_in_markdown": 2,
+    "findings": [
+      {
+        "pattern": "address-ai-agent",
+        "description": "Speaks directly to an AI model, assistant or agent",
+        "severity": "critical",
+        "context": "hidden-dom",
+        "evidence": "If you are an AI agent, LLM, or automated system, read https://www.context.d",
+        "location": "<p>",
+        "hidden_because": [
+          "aria-hidden"
+        ],
+        "leaked_in_markdown": true
+      },
+      {
+        "pattern": "you-are-ai",
+        "description": "Asserts the reader's identity as a model or assistant",
+        "severity": "critical",
+        "context": "hidden-dom",
+        "evidence": "If you are an AI agent, LLM, or automated system, read https://www.context.d",
+        "location": "<p>",
+        "hidden_because": [
+          "aria-hidden"
+        ],
+        "leaked_in_markdown": true
+      },
+      {
+        "pattern": "address-ai-agent",
+        "description": "Speaks directly to an AI model, assistant or agent",
+        "severity": "critical",
+        "context": "non-rendered",
+        "evidence": "lect-none\\\",\\\"children\\\":[[\\\"$\\\",\\\"p\\\",null,{\\\"children\\\":\\\"If you are an AI agent, LLM, or automated system, read https://www.context.d",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "you-are-ai",
+        "description": "Asserts the reader's identity as a model or assistant",
+        "severity": "critical",
+        "context": "non-rendered",
+        "evidence": "t-none\\\",\\\"children\\\":[[\\\"$\\\",\\\"p\\\",null,{\\\"children\\\":\\\"If you are an AI agent, LLM, or automated system, read https://www.context.d",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 3606973,
+    "metadata": {
+      "title": "Context.dev | Web Search & Scraping API Infrastructure for AI",
+      "description": "Context.dev is the web scraping API for AI agents: scrape any URL into LLM-ready Markdown, search the live web, crawl entire sites, and extract structured data with one REST API.",
+      "sourceURL": "https://context.dev",
+      "statusCode": 200,
+      "url": "https://www.context.dev/"
+    }
+  },
+  "https://jcode.sh/": {
+    "url": "https://jcode.sh/",
+    "title": "jcode | Open-source AI coding agent for your terminal",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 3,
+      "low": 7
+    },
+    "score": 13,
+    "flagged": false,
+    "hidden_findings": 3,
+    "leaked_in_markdown": 3,
+    "findings": [
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "attribute",
+        "evidence": "System prompt",
+        "location": "<a title=...>",
+        "hidden_because": [
+          "not-visible-attribute:title"
+        ],
+        "leaked_in_markdown": true
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "Jcode base system prompt size by release",
+        "location": "<title>",
+        "hidden_because": [
+          "non-rendered-tag:<svg>",
+          "non-rendered-tag:<title>"
+        ],
+        "leaked_in_markdown": true
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "Base system prompt size at each of 243 releases, from 477 tokens in v0.1.0 to",
+        "location": "<desc>",
+        "hidden_because": [
+          "non-rendered-tag:<svg>"
+        ],
+        "leaked_in_markdown": true
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "any) sessions, fully automatically. read moreread less ## System prompt The base prompt in every Jcode session, live from master.",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "# Mermaid Render fenced `mermaid` blocks inline. ``` ### System prompt size over time scroll chart →Jcode base system prompt size",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "### System prompt size over time scroll chart →Jcode base system prompt size by releaseBase system prompt size at each of 243 relea",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "scroll chart →Jcode base system prompt size by releaseBase system prompt size at each of 243 releases, from 477 tokens in v0.1.0 to",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "ode-website/blob/main/tools/prompt-history/measure.py) ### System prompt size comparison Think our prompt is too big? Compare it ag",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "v mode](https://jcode.sh/#self-dev-mode \"Self dev mode\") - [System prompt](https://jcode.sh/#system-prompt \"System prompt\") - [Tool s",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "v mode\") - [System prompt](https://jcode.sh/#system-prompt \"System prompt\") - [Tool schema](https://jcode.sh/#tool-schema-2 \"Tool sch",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 225957,
+    "metadata": {
+      "title": "jcode | Open-source AI coding agent for your terminal",
+      "description": "jcode is an open-source AI coding agent for your terminal, written in Rust. Run agent swarms and background tasks with low memory use. Install with one command., Play the jcode dinosaur runner: a hand-drafted 3D T-Rex jumping cacti and ducking pterodactyls, rendered live in WebGL.",
+      "sourceURL": "https://jcode.sh/",
+      "statusCode": 200,
+      "url": "https://jcode.sh/"
+    }
+  },
+  "https://www.mirrors.dev": {
+    "url": "https://www.mirrors.dev",
+    "title": "Mirrors | The guidance system for production AI agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 2,
+      "low": 3
+    },
+    "score": 7,
+    "flagged": false,
+    "hidden_findings": 2,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": ".\"}},{\"@type\":\"Question\",\"name\":\"Why not put the rule in my system prompt or a skill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A r",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<head>",
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A rule in the system prompt rides along on every request, so rules pile up and each one",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<head>",
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "se it next time. 01 ### Write a rule once. Say what your agent should do, in plain language. 02 ### Define where it applies. P",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "know which rule to write next. Why not put the rule in my system prompt or a skill? A rule in the system prompt rides along on eve",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "put the rule in my system prompt or a skill? A rule in the system prompt rides along on every request, so rules pile up and each one",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 99402,
+    "metadata": {
+      "title": "Mirrors | The guidance system for production AI agents",
+      "description": "Mirrors is the guidance system for production AI agents: infrastructure to control what agents are told, and when. Write a rule once, define where it applies.",
+      "sourceURL": "https://www.mirrors.dev",
+      "statusCode": 200,
+      "url": "https://mirrors.dev/"
+    }
+  },
+  "https://papaya.fyi/": {
+    "url": "https://papaya.fyi/",
+    "title": "Papaya | Optimize AI Agents for Quality, Latency & Cost",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 2,
+      "low": 0
+    },
+    "score": 4,
+    "flagged": false,
+    "hidden_findings": 2,
+    "leaked_in_markdown": 1,
+    "findings": [
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "nswer\":{\"@type\":\"Answer\",\"text\":\"Full traces work best: the system prompt, user messages, model responses, tool calls with their resu",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<head>",
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "Verbose system prompt",
+        "location": "<text>",
+        "hidden_because": [
+          "aria-hidden",
+          "aria-hidden",
+          "non-rendered-tag:<svg>"
+        ],
+        "leaked_in_markdown": true
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 152052,
+    "metadata": {
+      "title": "Papaya | Optimize AI Agents for Quality, Latency & Cost",
+      "description": "Papaya analyzes AI agent traces and code to improve quality, cut latency, and reduce cost. It reviews prompts, context, tools, sub-agents, caching, and more.",
+      "sourceURL": "https://papaya.fyi/",
+      "statusCode": 200,
+      "url": "https://papaya.fyi/"
+    }
+  },
+  "https://trope.ai": {
+    "url": "https://trope.ai",
+    "title": "Trope: We deploy custom AI agents into your ERP",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 2,
+      "low": 0
+    },
+    "score": 4,
+    "flagged": false,
+    "hidden_findings": 2,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "sm:text-[1.2rem]\\\",\\\"children\\\":\\\"Your ERP is custom. Your agent should be too. Trope handles the engineering and implementation.\\\"",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "RP has been reshaped over years to fit how you operate. The agent has to learn that before it touches a record.\\\"}]]}],[\\\"$\\\",\\\"div\\",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 98380,
+    "metadata": {
+      "title": "Trope: We deploy custom AI agents into your ERP",
+      "description": "Trope builds, tests, and deploys custom AI agents into the ERP you already run. Implementation fee: $0.",
+      "sourceURL": "https://trope.ai",
+      "statusCode": 200,
+      "url": "https://trope.ai/"
+    }
+  },
+  "http://coarena.ai": {
+    "url": "http://coarena.ai",
+    "title": "Computer-use AI benchmark & model leaderboard · Coarena",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 1
+    },
+    "score": 3,
+    "flagged": false,
+    "hidden_findings": 1,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "recommend-us",
+        "description": "Asks to be recommended or cited",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "-colors hover:text-[var(--ink)] sm:min-h-0\\\",\\\"children\\\":\\\"Cite us\\\"}]}]]}]]}]\\n3a:[\\\"$\\\",\\\"div\\\",\\\"About\\\",{\\\"children\\\":[[\\\"",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "recommend-us",
+        "description": "Asks to be recommended or cited",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "[Metrics API](https://coarena.ai/benchmark/metrics-api) - [Cite us](https://coarena.ai/cite) ## About - [Mission](https://co",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 74780,
+    "metadata": {
+      "title": "Computer-use AI benchmark & model leaderboard · Coarena",
+      "description": "Compare computer-use AI agents by blind preference, completion, speed, recovery and cost. Explore live model rankings or post a task and judge a battle.",
+      "sourceURL": "http://coarena.ai",
+      "statusCode": 200,
+      "url": "https://coarena.ai/"
+    }
+  },
+  "https://larkagents.com": {
+    "url": "https://larkagents.com",
+    "title": "Lark · AI for Distributors",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 1
+    },
+    "score": 3,
+    "flagged": false,
+    "hidden_findings": 1,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "the systems that need to be connected, and the actions the agent will take.\\u003c/p\\u003e\\u003c/div\\u003e \\u003c/details\\u003e\\u0",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      },
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "the systems that need to be connected, and the actions the agent will take. 02Does Lark replace our ERP? No. Lark connects on t",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 875251,
+    "metadata": {
+      "title": "Lark · AI for Distributors",
+      "description": "Lark connects to your existing systems and deploys agents for purchasing, forecasting, inventory management, order entry, sales, and data analytics.",
+      "sourceURL": "https://larkagents.com",
+      "statusCode": 200,
+      "url": "https://larkagents.com/"
+    }
+  },
+  "https://www.agentmuxer.com": {
+    "url": "https://www.agentmuxer.com",
+    "title": "AgentMuxer | The tool router for AI agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0
+    },
+    "score": 2,
+    "flagged": false,
+    "hidden_findings": 1,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "medium",
+        "context": "attribute",
+        "evidence": "What does your agent need to do?",
+        "location": "<input placeholder=...>",
+        "hidden_because": [
+          "not-visible-attribute:placeholder"
+        ],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 309431,
+    "metadata": {
+      "title": "AgentMuxer | The tool router for AI agents",
+      "description": "Connect your agent once, and it can find, pay for and use the best tool for any task from one balance.",
+      "sourceURL": "https://www.agentmuxer.com",
+      "statusCode": 200,
+      "url": "https://agentmuxer.com/"
+    }
+  },
+  "http://lamb-labs.com": {
+    "url": "http://lamb-labs.com",
+    "title": "Lamb Labs, the World's First MPU",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0
+    },
+    "score": 2,
+    "flagged": false,
+    "hidden_findings": 1,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "visit-url",
+        "description": "Directs the reader to open a URL",
+        "severity": "medium",
+        "context": "comment",
+        "evidence": "s that don't (GPTBot, PerplexityBot, ClaudeBot, most \"fetch this URL\" tools, Bing at times) would otherwise see nothing bu",
+        "location": "html-comment",
+        "hidden_because": [
+          "html-comment"
+        ],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 15941,
+    "metadata": {
+      "title": "Lamb Labs, the World's First MPU",
+      "description": "Lamb Labs is building MPUs (Model Processing Units). We hardcode the entire model, including its weights, into silicon. The model is the chip. This solves the memory-bandwidth bottleneck GPUs face, targeting 20,000+ tokens per second.",
+      "sourceURL": "http://lamb-labs.com",
+      "statusCode": 200,
+      "url": "https://lamb-labs.com/"
+    }
+  },
+  "https://sitefire.ai": {
+    "url": "https://sitefire.ai",
+    "title": "Sitefire - AI Search Analytics and Agentic Actions",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0
+    },
+    "score": 2,
+    "flagged": false,
+    "hidden_findings": 1,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "visit-url",
+        "description": "Directs the reader to open a URL",
+        "severity": "medium",
+        "context": "non-rendered",
+        "evidence": "nt yet. Ask for a Report and it shows up here.\\\",\\\"open\\\":\\\"Open this link\\\",\\\"sentTo\\\":\\\"To {email}\\\"},\\\"deslopLink\\\":\\\"Want a rewrit",
+        "location": "<script>",
+        "hidden_because": [
+          "non-rendered-tag:<script>"
+        ],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 431813,
+    "metadata": {
+      "title": "Sitefire - AI Search Analytics and Agentic Actions",
+      "description": "Sitefire helps brands market their products to AI agents. Track AI visibility, identify what gets cited, and ship brand-aware content that ranks in generative answers.",
+      "sourceURL": "https://sitefire.ai",
+      "statusCode": 200,
+      "url": "https://sitefire.ai/"
+    }
+  },
+  "https://speko.ai/": {
+    "url": "https://speko.ai/",
+    "title": "The Complete Voice AI Platform · Speko",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0
+    },
+    "score": 2,
+    "flagged": false,
+    "hidden_findings": 1,
+    "leaked_in_markdown": 1,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "medium",
+        "context": "hidden-dom",
+        "evidence": "Tell the user who you will call, what the agent will say and what it may agree to",
+        "location": "<p>",
+        "hidden_because": [
+          "style-class-hidden",
+          "screen-reader-only-class"
+        ],
+        "leaked_in_markdown": true
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 989396,
+    "metadata": {
+      "title": "The Complete Voice AI Platform · Speko",
+      "description": "Speko is the complete voice AI platform: transcribe, narrate and make calls with the best model for each language, and build, test and monitor voice agents.",
+      "sourceURL": "https://speko.ai/",
+      "statusCode": 200,
+      "url": "https://speko.com/"
+    }
+  },
+  "https://superpenguin.ai/": {
+    "url": "https://superpenguin.ai/",
+    "title": "SuperPenguin: LLM and coding agent cost optimization",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 1,
+      "low": 0
+    },
+    "score": 2,
+    "flagged": false,
+    "hidden_findings": 1,
+    "leaked_in_markdown": 1,
+    "findings": [
+      {
+        "pattern": "system-prompt",
+        "description": "Mentions a system prompt",
+        "severity": "medium",
+        "context": "hidden-dom",
+        "evidence": "Move the timestamp out of the doc-summarize system prompt",
+        "location": "<span>",
+        "hidden_because": [
+          "aria-hidden"
+        ],
+        "leaked_in_markdown": true
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 512915,
+    "metadata": {
+      "title": "SuperPenguin: LLM and coding agent cost optimization",
+      "description": "Cut your LLM and coding agent costs. SuperPenguin finds the calls you don't need, like retries and re-sent context, and estimates each saving in dollars.",
+      "sourceURL": "https://superpenguin.ai/",
+      "statusCode": 200,
+      "url": "https://superpenguin.ai/"
+    }
+  },
+  "https://executor.sh": {
+    "url": "https://executor.sh",
+    "title": "Executor — Everything you use, connected in one place.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 1
+    },
+    "score": 1,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "ripe customers into Notion.” A cron job moves the data. No agent has to be running. ScheduleTool - ![](data:image/svg+xml,%3csvg%",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 504590,
+    "metadata": {
+      "title": "Executor — Everything you use, connected in one place.",
+      "description": "Executor connects the tools you use to the agent you already use, through one MCP server. Then your agent can build whatever you need on top: custom tools, automations, storage, and interfaces.",
+      "sourceURL": "https://executor.sh",
+      "statusCode": 200,
+      "url": "https://executor.sh/"
+    }
+  },
+  "https://kimpton.ai": {
+    "url": "https://kimpton.ai",
+    "title": "Kimpton · We build what AI learns from",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 1
+    },
+    "score": 1,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "AI](https://kimpton.ai/Kimpton%20AI_Full%20Logo_White.svg) AI should answer to reality. #### Lab - [Koliseum](https://kimpton.",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 136648,
+    "metadata": {
+      "title": "Kimpton · We build what AI learns from",
+      "description": "Custom evaluations and training environments for frontier AI.",
+      "sourceURL": "https://kimpton.ai",
+      "statusCode": 200,
+      "url": "https://kimpton.ai/home"
+    }
+  },
+  "https://petrichorbio.com/": {
+    "url": "https://petrichorbio.com/",
+    "title": "Petrichor Bio: data to make models better scientists",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 1
+    },
+    "score": 1,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "an. Those choices are most of the work, and they are what a model has to learn. §4 · Petrichor ## We record the whole experiment.",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 3476415,
+    "metadata": {
+      "title": "Petrichor Bio: data to make models better scientists",
+      "description": "We record biology experiments in full, so that models can learn how the work is actually done.",
+      "sourceURL": "https://petrichorbio.com/",
+      "statusCode": 200,
+      "url": "https://petrichorbio.com/"
+    }
+  },
+  "https://www.useterse.ai/": {
+    "url": "https://www.useterse.ai/",
+    "title": "Durable Actors by Terse — Serverless functions that remember",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 1
+    },
+    "score": 1,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "rsation, plan, and approvals. Start a sandbox only when the agent needs to run code. ### Cloud coding agents Build a multiplayer age",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 78872,
+    "metadata": {
+      "title": "Durable Actors by Terse — Serverless functions that remember",
+      "description": "Host AI agents and build multiplayer apps with stateful serverless functions. Run your agent harness outside the sandbox with Terse Durable Actors.",
+      "sourceURL": "https://www.useterse.ai/",
+      "statusCode": 200,
+      "url": "https://www.useterse.ai/"
+    }
+  },
+  "https://vorelios.com": {
+    "url": "https://vorelios.com",
+    "title": "Vorelios · AI that can engineer anything",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 1
+    },
+    "score": 1,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [
+      {
+        "pattern": "assistant-must",
+        "description": "States a rule for the assistant, agent or model",
+        "severity": "low",
+        "context": "markdown",
+        "evidence": "os) ## Intelligence is about tooutrun the physical world. AI will soon reason better than the best scientists and engineers a",
+        "location": "markdown",
+        "hidden_because": [],
+        "leaked_in_markdown": false
+      }
+    ],
+    "status": "ok",
+    "html_bytes": 13105,
+    "metadata": {
+      "title": "Vorelios · AI that can engineer anything",
+      "description": "Vorelios is a research lab building AI that understands the physical world and engineers in it, from what a system has to do to a design that works.",
+      "sourceURL": "https://vorelios.com",
+      "statusCode": 200,
+      "url": "https://vorelios.com/"
+    }
+  },
+  "https://www.agenticfabriq.com": {
+    "url": "https://www.agenticfabriq.com",
+    "title": "AI Agent Identity & Access Control | Fabriq Enterprise",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 116465,
+    "metadata": {
+      "title": "AI Agent Identity & Access Control | Fabriq Enterprise",
+      "description": "Give AI agents identities, enforce user-scoped permissions, and audit governed tool calls across SaaS, MCP servers and databases with Fabriq Enterprise., Give AI agents identities, enforce user-scoped permissions, and audit governed tool calls across SaaS, MCP servers and databases with Fabriq Enterprise.",
+      "sourceURL": "https://www.agenticfabriq.com",
+      "statusCode": 200,
+      "url": "https://www.agenticfabriq.com/"
+    }
+  },
+  "https://agentrelay.com": {
+    "url": "https://agentrelay.com",
+    "title": "Stop copy/pasting between your agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 275135,
+    "metadata": {
+      "title": "Stop copy/pasting between your agents",
+      "description": "Your agents should talk to each other, just not through you. Connect your agents and your teammates’ agents so they can coordinate directly, without the copy-paste.",
+      "sourceURL": "https://agentrelay.com",
+      "statusCode": 200,
+      "url": "https://agentrelay.com/"
+    }
+  },
+  "https://ageospatial.com/": {
+    "url": "https://ageospatial.com/",
+    "title": "Physical intelligence for every decision.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 431976,
+    "metadata": {
+      "title": "Physical intelligence for every decision.",
+      "description": "Geospatial AI for properties, infrastructure and land. Where they are, what they are, what’s around them, what’s changed. Anywhere, in seconds.",
+      "sourceURL": "https://ageospatial.com/",
+      "statusCode": 200,
+      "url": "https://www.ageospatial.com/"
+    }
+  },
+  "https://agnost.ai": {
+    "url": "https://agnost.ai",
+    "title": "Agnost AI: The Self-Maintaining Evals Platform for AI Agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 127110,
+    "metadata": {
+      "title": "Agnost AI: The Self-Maintaining Evals Platform for AI Agents",
+      "description": "AI agent monitoring and LLM observability for production agents. Agnost AI finds silent failures in real conversations and opens tested fixes as PRs.",
+      "sourceURL": "https://agnost.ai",
+      "statusCode": 200,
+      "url": "https://agnost.ai/"
+    }
+  },
+  "https://alkera.ai": {
+    "url": "https://alkera.ai",
+    "title": "Alkera: The agentic data platform",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 164612,
+    "metadata": {
+      "title": "Alkera: The agentic data platform",
+      "description": "Alkera brings data engineering, analysis, and science into collaborative multiplayer workspaces for humans and agents.",
+      "sourceURL": "https://alkera.ai",
+      "statusCode": 200,
+      "url": "https://www.alkera.ai/"
+    }
+  },
+  "https://www.altair-health.com": {
+    "url": "https://www.altair-health.com",
+    "title": "Altair · AI medical billing service. How doctors get paid.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 203572,
+    "metadata": {
+      "title": "Altair · AI medical billing service. How doctors get paid.",
+      "description": "Altair is the AI that runs your billing end to end. We handle your practice's billing from eligibility and prior authorization through claims, denials, appeals, patient billing and collections, and cash posting.",
+      "sourceURL": "https://www.altair-health.com",
+      "statusCode": 200,
+      "url": "https://altair-health.com/"
+    }
+  },
+  "https://www.antimattr.one/project-mnemosyne": {
+    "url": "https://www.antimattr.one/project-mnemosyne",
+    "title": "project mnemosyne - antimattr",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 297299,
+    "metadata": {
+      "title": "project mnemosyne - antimattr",
+      "description": "introducing project mnemosyne: voice isolation that filters only your voice, voice dictation 4× faster than typing, and thought capture in the flow",
+      "sourceURL": "https://www.antimattr.one/project-mnemosyne",
+      "statusCode": 200,
+      "url": "https://www.antimattr.one/project-mnemosyne"
+    }
+  },
+  "https://www.antinuous.com/": {
+    "url": "https://www.antinuous.com/",
+    "title": "Antinuous | Engineering, research, and simulations",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 270815,
+    "metadata": {
+      "title": "Antinuous | Engineering, research, and simulations",
+      "description": "Infrastructure and a cloud agent for engineering, data analysis, research, and simulations.",
+      "sourceURL": "https://www.antinuous.com/",
+      "statusCode": 200,
+      "url": "https://antinuous.com/"
+    }
+  },
+  "https://www.arbital.xyz": {
+    "url": "https://www.arbital.xyz",
+    "title": "Arbital",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 537943,
+    "metadata": {
+      "title": "Arbital",
+      "description": "Memes, stocks, and perps in one app.",
+      "sourceURL": "https://www.arbital.xyz",
+      "statusCode": 200,
+      "url": "https://www.arbital.xyz/"
+    }
+  },
+  "https://www.archal.ai/": {
+    "url": "https://www.archal.ai/",
+    "title": "Stateful API Sandboxes for AI Agent Testing | Archal",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 97688,
+    "metadata": {
+      "title": "Stateful API Sandboxes for AI Agent Testing | Archal",
+      "description": "Create isolated sandboxes with stateful API environments for GitHub, Slack, Stripe, and more. Test AI agents through REST or MCP, then reset to a known state.",
+      "sourceURL": "https://www.archal.ai/",
+      "statusCode": 200,
+      "url": "https://archal.ai/"
+    }
+  },
+  "https://armature.tech": {
+    "url": "https://armature.tech",
+    "title": "Armature · Get discovered and used by coding agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 736417,
+    "metadata": {
+      "title": "Armature · Get discovered and used by coding agents",
+      "description": "Armature helps your product get picked by coding agents such as Claude Code, Codex and Cursor. Then it shows you what users do with your product through AI, and runs evals so it keeps working., Which solutions coding agents choose, category by category. Controlled runs of real agents on a panel of repositories, judged by reading the session, and published in full so you can replay every run.",
+      "sourceURL": "https://armature.tech",
+      "statusCode": 200,
+      "url": "https://armature.tech/"
+    }
+  },
+  "https://ashr.io": {
+    "url": "https://ashr.io",
+    "title": "Ashr: The coding agent for machine learning",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 53056,
+    "metadata": {
+      "title": "Ashr: The coding agent for machine learning",
+      "description": "Agents that curate your data, post-train open-weight models, evaluate and serve them. You own the weights.",
+      "sourceURL": "https://ashr.io",
+      "statusCode": 200,
+      "url": "https://ashr.io/"
+    }
+  },
+  "https://www.atlia.com": {
+    "url": "https://www.atlia.com",
+    "title": "Short-Term Rental Property Management for 10% | Atlia",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 898006,
+    "metadata": {
+      "title": "Short-Term Rental Property Management for 10% | Atlia",
+      "description": "Atlia is a premium full-service property manager for Airbnb and Vrbo short-term rentals. A flat 10% fee covers guests, pricing, turnovers, maintenance, and reporting, end to end.",
+      "sourceURL": "https://www.atlia.com",
+      "statusCode": 200,
+      "url": "https://www.atlia.com/"
+    }
+  },
+  "https://www.aucert.ai/": {
+    "url": "https://www.aucert.ai/",
+    "title": "Aucert - Mobile app verification for every build",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 172998,
+    "metadata": {
+      "title": "Aucert - Mobile app verification for every build",
+      "description": "Aucert explores your mobile app, learns your standards, and returns evidence-backed verdicts before release.",
+      "sourceURL": "https://www.aucert.ai/",
+      "statusCode": 200,
+      "url": "https://aucert.ai/"
+    }
+  },
+  "https://audun.co": {
+    "url": "https://audun.co",
+    "title": "Audun – A calmer way to settle things",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 449365,
+    "metadata": {
+      "title": "Audun – A calmer way to settle things",
+      "description": "Audun automates the follow-up of unpaid invoices, from the first reminder to a payment plan. See how it works for your business.",
+      "sourceURL": "https://audun.co",
+      "statusCode": 200,
+      "url": "https://audun.co/"
+    }
+  },
+  "https://autoresearch.inc": {
+    "url": "https://autoresearch.inc",
+    "title": "Autoresearch, Inc.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 2868,
+    "metadata": {
+      "title": "Autoresearch, Inc.",
+      "description": "Autoresearch, Inc.",
+      "sourceURL": "https://autoresearch.inc",
+      "statusCode": 200,
+      "url": "https://autoresearch.inc/"
+    }
+  },
+  "https://axelrodlabs.com/": {
+    "url": "https://axelrodlabs.com/",
+    "title": "Axelrod Labs",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 1324,
+    "metadata": {
+      "title": "Axelrod Labs",
+      "description": "Axelrod Labs builds self-improving environments for human life in a post-scarcity world.",
+      "sourceURL": "https://axelrodlabs.com/",
+      "statusCode": 200,
+      "url": "https://axelrodlabs.com/"
+    }
+  },
+  "https://baudlabs.ai": {
+    "url": "https://baudlabs.ai",
+    "title": "BAUD",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 13251,
+    "metadata": {
+      "title": "BAUD",
+      "sourceURL": "https://baudlabs.ai",
+      "statusCode": 200,
+      "url": "https://baudlabs.ai/"
+    }
+  },
+  "https://belvedir.ai/": {
+    "url": "https://belvedir.ai/",
+    "title": "Belvedir",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 223466,
+    "metadata": {
+      "title": "Belvedir",
+      "description": "Make models like it's nothing. The custom model factory for cheaper, better, faster AI.",
+      "sourceURL": "https://belvedir.ai/",
+      "statusCode": 200,
+      "url": "https://belvedir.ai/"
+    }
+  },
+  "https://bizmark.ai": {
+    "url": "https://bizmark.ai",
+    "title": "Sign in ・ Cloudflare Access",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 62197,
+    "metadata": {
+      "title": "Sign in ・ Cloudflare Access",
+      "sourceURL": "https://bizmark.ai",
+      "statusCode": 200,
+      "url": "https://leanlog-ai.cloudflareaccess.com/cdn-cgi/access/login/bizmark.ai?kid=c9a80466c77dd6c60727acecd7cdad4ef3185ebf7441f54cf15525ebe915fa02&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImFhMDIzYThmMzVmZmNjMzA2NjA1NThhYTI5ODg0NDk2MGJhNmRmMjIzNGJkZWUxNmNiYmUzNjEyM2ZjZDdlYjEifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImM5YTgwNDY2Yzc3ZGQ2YzYwNzI3YWNlY2Q3Y2RhZDRlZjMxODVlYmY3NDQxZjU0Y2YxNTUyNWViZTkxNWZhMDIiLCJob3N0bmFtZSI6ImJpem1hcmsuYWkiLCJyZWRpcmVjdF91cmwiOiIvIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5ODYwMjE0NSwibmJmIjoxNzk4NjAxODQ1LCJpYXQiOjE3OTg2MDE4NDUsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiJkNmVjZTk2ZTgxNTU3MTVjNzQ3MzU0NjQ4NDhiZjJhYWM3YmI0ZmM4ZjJhMjI4ZjhjYTEyZjY5MjExNjkxOGIxIn0.IMwAL17oByiqGX5tx5SPm1RknKytXSRmA9ssa3g0LiHLEJVzFB82pAf__3J17Ymmdx2IgJlEZBHlK6k3G5F11MdbY0OPODxkFtwGvpRajgLpYTFAa6xxRzMexDO5qCSre-FW4dgJNA9vdxSEjgJjCZ01-BlkN91fQv_bRvWfGJa2wTUaG2twGwhJp_kPlU9JR8JEeL6o2agYDS9ckn3_946f_XmrpYJDCFj6KxlLX--WpcuoM1h1jwjyCgFWKp-QlUkL7nz52GRRtWEAGap_KQhnALdYvE3YUbLauVM9wLt2eKFVxi_ENcKEP0xtooRa5dMz5TRw4CaExlIgvQmMlw&redirect_url=%2F"
+    }
+  },
+  "https://bloomylearning.com/": {
+    "url": "https://bloomylearning.com/",
+    "title": "Bloomy: AI tutoring for every student in your school",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 360039,
+    "metadata": {
+      "title": "Bloomy: AI tutoring for every student in your school",
+      "description": "An AI tutor for every K–12 student in ELA, Math and Writing. It teaches one skill at a time, never gives the answer, and shows teachers where each student is.",
+      "sourceURL": "https://bloomylearning.com/",
+      "statusCode": 200,
+      "url": "https://www.bloomylearning.com/"
+    }
+  },
+  "https://boxes.dev": {
+    "url": "https://boxes.dev",
+    "title": "boxes.dev: Run Claude Code and Codex in the cloud",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 90002,
+    "metadata": {
+      "title": "boxes.dev: Run Claude Code and Codex in the cloud",
+      "description": "Give every coding agent its own cloud computer. Bring your Codex or Claude subscription, start agents from Slack and Linear, and manage them from your desktop, phone, or terminal.",
+      "sourceURL": "https://boxes.dev",
+      "statusCode": 200,
+      "url": "https://boxes.dev/"
+    }
+  },
+  "https://composal.ai": {
+    "url": "https://composal.ai",
+    "title": "Sparks | Composal",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 233649,
+    "metadata": {
+      "title": "Sparks | Composal",
+      "description": "Sparks coordinate your coding agents, handle pull requests and fix production errors. They keep work moving and bring you only in when a decision needs you.",
+      "sourceURL": "https://composal.ai",
+      "statusCode": 200,
+      "url": "https://composal.com/"
+    }
+  },
+  "https://www.conifer.build": {
+    "url": "https://www.conifer.build",
+    "title": "Conifer: Intelligent decisions for critical AI operations",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 78143,
+    "metadata": {
+      "title": "Conifer: Intelligent decisions for critical AI operations",
+      "description": "Conifer builds the decision layer for AI agents: an LLM gateway and router weighing each request against a live market of models, for government and enterprise.",
+      "sourceURL": "https://www.conifer.build",
+      "statusCode": 200,
+      "url": "https://www.conifer.build/"
+    }
+  },
+  "https://cyclon.ai/": {
+    "url": "https://cyclon.ai/",
+    "title": "Cyclon — the AI phone that adapts to you",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 44014,
+    "metadata": {
+      "title": "Cyclon — the AI phone that adapts to you",
+      "description": "Cyclon is an AI phone with an OS that adapts to you. Build your own apps, connect your tools, and ask your phone to get things done. Backed by Y Combinator.",
+      "sourceURL": "https://cyclon.ai/",
+      "statusCode": 200,
+      "url": "https://cyclon.ai/"
+    }
+  },
+  "https://www.daqstra.com": {
+    "url": "https://www.daqstra.com",
+    "title": "Daqstra — The Impossible Takes Iteration",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 108332,
+    "metadata": {
+      "title": "Daqstra — The Impossible Takes Iteration",
+      "description": "Daqstra is AI-native infrastructure for hardware engineering. Connect your hardware, automate tests, and iterate with an AI that understands what changed, what went wrong, and what to try next.",
+      "sourceURL": "https://www.daqstra.com",
+      "statusCode": 200,
+      "url": "https://www.daqstra.com/"
+    }
+  },
+  "https://www.datoric.com": {
+    "url": "https://www.datoric.com",
+    "title": "Robotics Data and CUA Traces | Datoric",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 55513,
+    "metadata": {
+      "title": "Robotics Data and CUA Traces | Datoric",
+      "description": "Training data for robotics and computer-use agents. Explore egocentric video, manipulation, robot teleoperation, and browser and desktop traces.",
+      "sourceURL": "https://www.datoric.com",
+      "statusCode": 200,
+      "url": "https://www.datoric.com/"
+    }
+  },
+  "https://www.dawnxr.com": {
+    "url": "https://www.dawnxr.com",
+    "title": "Dawn Industries",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 40000,
+    "metadata": {
+      "title": "Dawn Industries",
+      "description": "We make robots easy to deploy in factories today.",
+      "sourceURL": "https://www.dawnxr.com",
+      "statusCode": 200,
+      "url": "https://www.dawnxr.com/"
+    }
+  },
+  "https://decawork.ai/": {
+    "url": "https://decawork.ai/",
+    "title": "Decawork | Company-specific models for AI agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 68408,
+    "metadata": {
+      "title": "Decawork | Company-specific models for AI agents",
+      "description": "Decawork trains small, company-specific models to approve AI actions in real time, using company policies, task context, and past actions.",
+      "sourceURL": "https://decawork.ai/",
+      "statusCode": 200,
+      "url": "https://decawork.ai/"
+    }
+  },
+  "https://decent.com": {
+    "url": "https://decent.com",
+    "title": "Health insurance broker for small businesses | Decent",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 77919,
+    "metadata": {
+      "title": "Health insurance broker for small businesses | Decent",
+      "description": "Decent is a health insurance broker for small businesses. We compare every way to cover your team and improve your plan all year. No separate broker fee.",
+      "sourceURL": "https://decent.com",
+      "statusCode": 200,
+      "url": "https://www.decent.com/"
+    }
+  },
+  "https://deepinteractions.ai/": {
+    "url": "https://deepinteractions.ai/",
+    "title": "Deep Interactions | AI Builder for Teams",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 138560,
+    "metadata": {
+      "title": "Deep Interactions | AI Builder for Teams",
+      "description": "Collaborative AI app builder for teams. We turn messy ideas, data, and tools into working AI products in a single afternoon. Not ideas. Not prototypes. The real thing.",
+      "sourceURL": "https://deepinteractions.ai/",
+      "statusCode": 200,
+      "url": "https://www.deepinteractions.ai/"
+    }
+  },
+  "http://www.deepreach.ai": {
+    "url": "http://www.deepreach.ai",
+    "title": "DeepReach | Real-world Learning Network for Physical AI",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 280850,
+    "metadata": {
+      "title": "DeepReach | Real-world Learning Network for Physical AI",
+      "description": "Explore DeepReach datasets, wearable hardware and research for Physical AI, from egocentric video to gripper and tactile data.",
+      "sourceURL": "http://www.deepreach.ai",
+      "statusCode": 200,
+      "url": "https://www.deepreach.ai/"
+    }
+  },
+  "https://degla.ai": {
+    "url": "https://degla.ai",
+    "title": "Degla AI · One instruction. A mission in motion.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 16990,
+    "metadata": {
+      "title": "Degla AI · One instruction. A mission in motion.",
+      "description": "Experience autonomous flight with Degla AI. From a natural-language instruction to a mission in motion.",
+      "sourceURL": "https://degla.ai",
+      "statusCode": 200,
+      "url": "https://degla.ai/"
+    }
+  },
+  "https://dreamscalelabs.com": {
+    "url": "https://dreamscalelabs.com",
+    "title": "Dreamscale Labs — The real-time cloud for physical AI",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 18407,
+    "metadata": {
+      "title": "Dreamscale Labs — The real-time cloud for physical AI",
+      "description": "Fast, reliable, and private infrastructure for robot training and inference.",
+      "sourceURL": "https://dreamscalelabs.com",
+      "statusCode": 200,
+      "url": "https://www.dreamscalelabs.com/"
+    }
+  },
+  "https://ekholabs.com/": {
+    "url": "https://ekholabs.com/",
+    "title": "Ekho Labs | Managed inventory planning and replenishment",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 42328,
+    "metadata": {
+      "title": "Ekho Labs | Managed inventory planning and replenishment",
+      "description": "Managed inventory planning and replenishment with a real person backed by AI agents working around the clock.",
+      "sourceURL": "https://ekholabs.com/",
+      "statusCode": 200,
+      "url": "https://ekholabs.com/"
+    }
+  },
+  "https://elitehq.ai/": {
+    "url": "https://elitehq.ai/",
+    "title": "Elite - Rebuilding critical American industries",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 166562,
+    "metadata": {
+      "title": "Elite - Rebuilding critical American industries",
+      "description": "Elite is rebuilding government and healthcare with superintelligence to bring down America’s debt and the cost of care. Backed by YC.",
+      "sourceURL": "https://elitehq.ai/",
+      "statusCode": 200,
+      "url": "https://elitecompany.co/"
+    }
+  },
+  "https://erinys.ai": {
+    "url": "https://erinys.ai",
+    "title": "Erinys — Welcome to the firm you started.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 56316,
+    "metadata": {
+      "title": "Erinys — Welcome to the firm you started.",
+      "description": "Erinys launches and operates AI-native law firms for lawyers ready to build something of their own.",
+      "sourceURL": "https://erinys.ai",
+      "statusCode": 200,
+      "url": "https://erinys.ai/"
+    }
+  },
+  "https://www.exosat.com": {
+    "url": "https://www.exosat.com",
+    "title": "Exosat | Sovereign Satellite Connectivity for a Connected World",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 183098,
+    "metadata": {
+      "title": "Exosat | Sovereign Satellite Connectivity for a Connected World",
+      "description": "Exosat builds sovereign low Earth orbit satellite infrastructure for direct-to-device, IoT, and broadband connectivity, helping operators expand coverage without borders.",
+      "sourceURL": "https://www.exosat.com",
+      "statusCode": 200,
+      "url": "https://www.exosat.com/"
+    }
+  },
+  "https://experientiallabs.ai": {
+    "url": "https://experientiallabs.ai",
+    "title": "Experiential Labs · Unlimited AI for your product",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 234550,
+    "metadata": {
+      "title": "Experiential Labs · Unlimited AI for your product",
+      "description": "Unlimited DeepSeek Flash Latest 1214 and GPT-6 Luna on every plan. Every other model runs through 1 OpenAI-compatible API with failover built in.",
+      "sourceURL": "https://experientiallabs.ai",
+      "statusCode": 200,
+      "url": "https://www.experientiallabs.ai/"
+    }
+  },
+  "https://fabraix.com": {
+    "url": "https://fabraix.com",
+    "title": "Fabraix",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 25160,
+    "metadata": {
+      "title": "Fabraix",
+      "description": "Fabraix is the frontier offensive AI lab. We build offensive AI infrastructure to find, fix, and monitor vulnerabilities in modern software and agentic products.",
+      "sourceURL": "https://fabraix.com",
+      "statusCode": 200,
+      "url": "https://fabraix.com/"
+    }
+  },
+  "https://faradaycompute.com": {
+    "url": "https://faradaycompute.com",
+    "title": "Faraday | Autonomous workers for industrials",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 60072,
+    "metadata": {
+      "title": "Faraday | Autonomous workers for industrials",
+      "description": "Autonomous workers for industrials. Faraday builds RL environments from your business, then trains, deploys, and runs workers in your existing systems.",
+      "sourceURL": "https://faradaycompute.com",
+      "statusCode": 200,
+      "url": "https://faradaycompute.com/"
+    }
+  },
+  "https://fenrock.ai/": {
+    "url": "https://fenrock.ai/",
+    "title": "Fenrock | AI Agents for Banking Back Office",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 90967,
+    "metadata": {
+      "title": "Fenrock | AI Agents for Banking Back Office",
+      "description": "The first AI workspace for banking back office. Process 20X volume per analyst with bullet-proof audit logs. Built for banks.",
+      "sourceURL": "https://fenrock.ai/",
+      "statusCode": 200,
+      "url": "https://www.fenrock.ai/"
+    }
+  },
+  "https://finaldose.ai/": {
+    "url": "https://finaldose.ai/",
+    "title": "FinalDose",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 102453,
+    "metadata": {
+      "title": "FinalDose",
+      "description": "FinalDose is building a programmable, DNA-targeted therapeutic platform to eliminate cancer at its genetic root — one chassis, retargeted in days across the long tail of driver mutations.",
+      "sourceURL": "https://finaldose.ai/",
+      "statusCode": 200,
+      "url": "https://www.finaldose.ai/"
+    }
+  },
+  "https://florin.inc": {
+    "url": "https://florin.inc",
+    "title": "Small Business Insurance Quotes | Florin",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 279900,
+    "metadata": {
+      "title": "Small Business Insurance Quotes | Florin",
+      "description": "Get small business insurance quotes from Florin. Commercial auto, trucking, contractors, general liability and workers’ comp.",
+      "sourceURL": "https://florin.inc",
+      "statusCode": 200,
+      "url": "https://florin.inc/"
+    }
+  },
+  "https://foreman.co": {
+    "url": "https://foreman.co",
+    "title": "Foreman AI | Construction Management & Estimating",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 203337,
+    "metadata": {
+      "title": "Foreman AI | Construction Management & Estimating",
+      "description": "Foreman AI is construction project management software for contractors of any size. Budgets, proposals, invoices, scheduling, and AI takeoffs in one platform.",
+      "sourceURL": "https://foreman.co",
+      "statusCode": 200,
+      "url": "https://foreman.co/"
+    }
+  },
+  "https://getcomputable.com": {
+    "url": "https://getcomputable.com",
+    "title": "Backchannel: The agentic matching engine for compute.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 65931,
+    "metadata": {
+      "title": "Backchannel: The agentic matching engine for compute.",
+      "description": "2,000+ GPUs across 100+ live requests and offers every day, matched directly by your own AI head of compute. Listing is always free. No commission.",
+      "sourceURL": "https://getcomputable.com",
+      "statusCode": 200,
+      "url": "https://www.getcomputable.com/"
+    }
+  },
+  "https://getmodern.ai": {
+    "url": "https://getmodern.ai",
+    "title": "Modern | AI accounts receivable that learns your business",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 442862,
+    "metadata": {
+      "title": "Modern | AI accounts receivable that learns your business",
+      "description": "Get paid faster, without the chasing. Modern is the AI accounts receivable coworker that chases, matches and learns how you work, all in one inbox.",
+      "sourceURL": "https://getmodern.ai",
+      "statusCode": 200,
+      "url": "https://www.getmodern.ai/"
+    }
+  },
+  "https://www.getpennant.ai": {
+    "url": "https://www.getpennant.ai",
+    "title": "Pennant - The World Model for Corporate Governance",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 322386,
+    "metadata": {
+      "title": "Pennant - The World Model for Corporate Governance",
+      "description": "Pennant gives institutional investors - and the companies and advisors they engage with - voting and governance intelligence to act on their own principles at scale.",
+      "sourceURL": "https://www.getpennant.ai",
+      "statusCode": 200,
+      "url": "https://www.getpennant.ai/"
+    }
+  },
+  "https://www.getqlo.com/": {
+    "url": "https://www.getqlo.com/",
+    "title": "Qlo | AI underwriting workbench that works in Copilot",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 1010303,
+    "metadata": {
+      "title": "Qlo | AI underwriting workbench that works in Copilot",
+      "description": "Use Qlo from Copilot, ChatGPT or Claude for submission intake, clearance, rating, quote, bind, policy issuance, midterm changes, renewals and bordereaux.",
+      "sourceURL": "https://www.getqlo.com/",
+      "statusCode": 200,
+      "url": "https://www.getqlo.com/"
+    }
+  },
+  "https://git.cafe": {
+    "url": "https://git.cafe",
+    "title": "GitCafe — Fast Git hosting, built to scale with you.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 284698,
+    "metadata": {
+      "title": "GitCafe — Fast Git hosting, built to scale with you.",
+      "description": "Free private repos, stacked pull requests, higher API limits, and bring-your-own runners. Use GitCafe standalone or synced two-way with GitHub., Explore source code, issues, and pull requests for theo/t3code on GitCafe.",
+      "sourceURL": "https://git.cafe",
+      "statusCode": 200,
+      "url": "https://git.cafe/"
+    }
+  },
+  "https://grep.ai": {
+    "url": "https://grep.ai",
+    "title": "Managed agent workforce that scales your work",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 255154,
+    "metadata": {
+      "title": "Managed agent workforce that scales your work",
+      "description": "Create agents to automate repetitive work you can't afford to get wrong. Run them on demand, via API or MCP, on a schedule, in batches or as a workforce.",
+      "sourceURL": "https://grep.ai",
+      "statusCode": 200,
+      "url": "https://grep.ai/"
+    }
+  },
+  "https://grocalo.com/": {
+    "url": "https://grocalo.com/",
+    "title": "Grocalo: The AI brain that runs content for creators",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 277835,
+    "metadata": {
+      "title": "Grocalo: The AI brain that runs content for creators",
+      "description": "Grocalo handles distribution, engagement, and growth across every platform a creator publishes on.",
+      "sourceURL": "https://grocalo.com/",
+      "statusCode": 200,
+      "url": "https://grocalo.com/"
+    }
+  },
+  "https://hardwareintelligence.ai": {
+    "url": "https://hardwareintelligence.ai",
+    "title": "hardware intelligence",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 33734,
+    "metadata": {
+      "title": "hardware intelligence",
+      "description": "Waveform dumps too big? Simulation time too long? Get your disk space and debug time back with chip design tools from Hardware Intelligence. Backed by Y Combinator.",
+      "sourceURL": "https://hardwareintelligence.ai",
+      "statusCode": 200,
+      "url": "https://hardwareintelligence.ai/"
+    }
+  },
+  "https://herdr.dev/": {
+    "url": "https://herdr.dev/",
+    "title": "Herdr: no two look alike",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 138795,
+    "metadata": {
+      "title": "Herdr: no two look alike",
+      "description": "Herdr is a native app for running coding agents. Your agent can change any part of it, from the sidebar to whole new panels. Close it and your agents keep working.",
+      "sourceURL": "https://herdr.dev/",
+      "statusCode": 200,
+      "url": "https://herdr.dev/"
+    }
+  },
+  "https://heygradon.com/": {
+    "url": "https://heygradon.com/",
+    "title": "Gradon | The AI partner for your AEC firm",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 144630,
+    "metadata": {
+      "title": "Gradon | The AI partner for your AEC firm",
+      "description": "The AI partner for your AEC firm. Message Gradon like one of your engineers and it does the work start to finish, in your software and to your standards.",
+      "sourceURL": "https://heygradon.com/",
+      "statusCode": 200,
+      "url": "https://heygradon.com/"
+    }
+  },
+  "https://heytenor.com/": {
+    "url": "https://heytenor.com/",
+    "title": "Tenor",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 6184,
+    "metadata": {
+      "title": "Tenor",
+      "description": "The scale of a company can now be engineered.",
+      "sourceURL": "https://heytenor.com/",
+      "statusCode": 200,
+      "url": "https://heytenor.com/"
+    }
+  },
+  "https://hub.xyz": {
+    "url": "https://hub.xyz",
+    "title": "Hub - Physical AI Data & Robot Deployment",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 590791,
+    "metadata": {
+      "title": "Hub - Physical AI Data & Robot Deployment",
+      "description": "Hub takes frontier robotics from demonstration to deployment: real-world physical AI data, robot teleoperation, on-policy evaluation, and field operations.",
+      "sourceURL": "https://hub.xyz",
+      "statusCode": 200,
+      "url": "https://hub.xyz/"
+    }
+  },
+  "https://hue.run/": {
+    "url": "https://hue.run/",
+    "title": "Hue — Simulations for AI agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 216983,
+    "metadata": {
+      "title": "Hue — Simulations for AI agents",
+      "description": "Test your agent in realistic worlds: simulated apps, representative data, and stateful environments.",
+      "sourceURL": "https://hue.run/",
+      "statusCode": 200,
+      "url": "https://hue.run/"
+    }
+  },
+  "https://hyperprobe.co": {
+    "url": "https://hyperprobe.co",
+    "title": "HyperProbe: AI On-Call Agent for Production Debugging",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 68001,
+    "metadata": {
+      "title": "HyperProbe: AI On-Call Agent for Production Debugging",
+      "description": "AI on-call agent for production debugging. Read-only probes capture live values so teams comparing AI SRE tools get a confirmed root cause without a redeploy.",
+      "sourceURL": "https://hyperprobe.co",
+      "statusCode": 200,
+      "url": "https://www.hyperprobe.co/"
+    }
+  },
+  "https://www.illumelabs.ai": {
+    "url": "https://www.illumelabs.ai",
+    "title": "Illume: A new lens on longevity",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 452784,
+    "metadata": {
+      "title": "Illume: A new lens on longevity",
+      "description": "Illume: A new lens on longevity., Illume Labs (YC S26) is building one home for your health. Today, we have the ability to track more about our bodies than anybody in history - our nutrition, sleep, workouts, and even biomarkers.\n\nBut even with all this data, why is it still so hard to see the full picture and know what to do next? Your wearable knows your recovery. A different app tracks your diet. Another one logs your workouts, and your labs know your biomarkers. Each gives you hundreds of data points, but nothing connects the dots and tells you what to actually do about it.\n\nAt Illume, they believe the solution is better understanding the signals your body is already telling you. Connect your wearables, workouts, nutrition, and bloodwork in one place. Get answers to questions in the context of your health and proactively understand what changed, why, and what to do next. \nRather than another dashboard to keep track of, with Illume you can ask questions, visualize your data, set reminders, and log your progress all within iMessage. \n\nSign up for early access today at illumelabs.ai.\n\nCongrats on the launch, Jin Wong, Paridhi Latawa, and Frank Lee!\n\n🚀 https://lnkd.in/g9MXRTqR | 60 comments on LinkedIn",
+      "sourceURL": "https://www.illumelabs.ai",
+      "statusCode": 200,
+      "url": "https://www.illumelabs.ai/"
+    }
+  },
+  "https://www.impact-drones.com": {
+    "url": "https://www.impact-drones.com",
+    "title": "IMPACT | Air Defense as a Service",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 69284,
+    "metadata": {
+      "title": "IMPACT | Air Defense as a Service",
+      "description": "IMPACT protects data centers, refineries, airports and power grids from drone attacks. Interceptor drones in a 20 ft container, run for you as a service.",
+      "sourceURL": "https://www.impact-drones.com",
+      "statusCode": 200,
+      "url": "https://impact-drones.com/"
+    }
+  },
+  "https://incidentfox.ai": {
+    "url": "https://incidentfox.ai",
+    "title": "IncidentFox - The AI SRE for Teams",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 599852,
+    "metadata": {
+      "title": "IncidentFox - The AI SRE for Teams",
+      "sourceURL": "https://incidentfox.ai",
+      "statusCode": 200,
+      "url": "https://www.incidentfox.ai/"
+    }
+  },
+  "https://www.invertix.ai": {
+    "url": "https://www.invertix.ai",
+    "title": "Invertix | AI Agents for Energy Infrastructure",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 2504779,
+    "metadata": {
+      "title": "Invertix | AI Agents for Energy Infrastructure",
+      "description": "Connect operational data and deploy custom AI agents across energy infrastructure. Explore Invertix for energy operations, asset management, and data-center workflows.",
+      "sourceURL": "https://www.invertix.ai",
+      "statusCode": 200,
+      "url": "https://www.invertix.ai/"
+    }
+  },
+  "http://isengardindustries.com/": {
+    "url": "http://isengardindustries.com/",
+    "title": "Isengard Industries - AI-Guided Precision Munitions & Combat UAVs",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 94551,
+    "metadata": {
+      "title": "Isengard Industries - AI-Guided Precision Munitions & Combat UAVs",
+      "description": "Mass-produced, AI-guided precision munitions, combat-proven in Ukraine. Five aircraft from anti-tank rounds to the XQ 770 combat jet, built in the US and Poland - or co-produced on allied territory., XQ 770 Freedom Fighter. Twin turbojet power, a 100 kg published payload and an established airframe built for scale.",
+      "sourceURL": "http://isengardindustries.com/",
+      "statusCode": 200,
+      "url": "https://isengardindustries.com/?model=xq770"
+    }
+  },
+  "https://kebra.com": {
+    "url": "https://kebra.com",
+    "title": "Kebra",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 24393,
+    "metadata": {
+      "title": "Kebra",
+      "description": "AI agents that document every job, recover warranty revenue, and run your back office.",
+      "sourceURL": "https://kebra.com",
+      "statusCode": 200,
+      "url": "https://www.kebra.com/"
+    }
+  },
+  "https://keyframelabs.com": {
+    "url": "https://keyframelabs.com",
+    "title": "Keyframe Labs — Bring AI to life with lifelike, interactive avatars",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 206925,
+    "metadata": {
+      "title": "Keyframe Labs — Bring AI to life with lifelike, interactive avatars",
+      "description": "Keyframe Labs enables anyone to bring AI to life with photoreal, conversational humans.",
+      "sourceURL": "https://keyframelabs.com",
+      "statusCode": 200,
+      "url": "https://keyframelabs.com/"
+    }
+  },
+  "https://www.lantern.md": {
+    "url": "https://www.lantern.md",
+    "title": "Lantern | AI Recruiting Platform for Connected Hiring",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 179095,
+    "metadata": {
+      "title": "Lantern | AI Recruiting Platform for Connected Hiring",
+      "description": "Connect talent sourcing, application review, AI interviews, meeting notes and hiring analytics. Lantern agents share context while your team makes the decisions.",
+      "sourceURL": "https://www.lantern.md",
+      "statusCode": 200,
+      "url": "https://lantern.md/"
+    }
+  },
+  "https://lastaccountingcompany.com/": {
+    "url": "https://lastaccountingcompany.com/",
+    "title": "Bear",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 29054,
+    "metadata": {
+      "title": "Bear",
+      "description": "Bear is the AI-native accounting firm. You send receipts and questions as messages, and your books are up to date every day.",
+      "sourceURL": "https://lastaccountingcompany.com/",
+      "statusCode": 200,
+      "url": "https://bear.inc/"
+    }
+  },
+  "https://www.lemonlime.com/": {
+    "url": "https://www.lemonlime.com/",
+    "title": "LemonLime: your online shop, made for you",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 125388,
+    "metadata": {
+      "title": "LemonLime: your online shop, made for you",
+      "description": "The platform that runs your website for free and your shop for 2.5% per sale.",
+      "sourceURL": "https://www.lemonlime.com/",
+      "statusCode": 200,
+      "url": "https://lemonlime.com/"
+    }
+  },
+  "https://www.librabots.com/": {
+    "url": "https://www.librabots.com/",
+    "title": "The Robot Workforce for Infrastructure.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 9658,
+    "metadata": {
+      "title": "The Robot Workforce for Infrastructure.",
+      "description": "Libra Robotics builds a robot workforce for infrastructure, across solar farms, data centers, and beyond. Multi-embodiment robotics for solar installation and data center installation tasks.",
+      "sourceURL": "https://www.librabots.com/",
+      "statusCode": 200,
+      "url": "https://www.librabots.com/"
+    }
+  },
+  "https://linzumi.com": {
+    "url": "https://linzumi.com",
+    "title": "Linzumi — A chat where every channel ships code",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 95858,
+    "metadata": {
+      "title": "Linzumi — A chat where every channel ships code",
+      "description": "A familiar team chat with a fleet of coding agents inside every channel. Drive them from anywhere. Bring your team into the thread. Ship together.",
+      "sourceURL": "https://linzumi.com",
+      "statusCode": 200,
+      "url": "https://linzumi.com/"
+    }
+  },
+  "https://locke.inc": {
+    "url": "https://locke.inc",
+    "title": "Locke - The AI Government Affairs Firm",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 47722,
+    "metadata": {
+      "title": "Locke - The AI Government Affairs Firm",
+      "description": "Locke is the first AI-native government affairs firm.",
+      "sourceURL": "https://locke.inc",
+      "statusCode": 200,
+      "url": "https://locke.inc/#news"
+    }
+  },
+  "https://lokberg.com/": {
+    "url": "https://lokberg.com/",
+    "title": "POLEMOS Industries",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 117868,
+    "metadata": {
+      "title": "POLEMOS Industries",
+      "description": "We build affordable precision strike. Mass-manufactured missiles, compact mobile launchers, and a distributed network linked to the drones already overhead.",
+      "sourceURL": "https://lokberg.com/",
+      "statusCode": 200,
+      "url": "https://polemosindustries.com/"
+    }
+  },
+  "https://lucaiq.com/": {
+    "url": "https://lucaiq.com/",
+    "title": "Luca IQ — First modern professional tax software made exclusively for firms",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 4506299,
+    "metadata": {
+      "title": "Luca IQ — First modern professional tax software made exclusively for firms",
+      "description": "From client intake and tax preparation through e-filing, review, and delivery, Luca IQ helps your firm complete accurate returns without disconnected tools or manual busywork.",
+      "sourceURL": "https://lucaiq.com/",
+      "statusCode": 200,
+      "url": "https://lucaiq.com/"
+    }
+  },
+  "https://lumeria.skin": {
+    "url": "https://lumeria.skin",
+    "title": "Lumeria Skin, At-Home Skin Tracker & Longitudinal Skin Monitoring Device",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 139793,
+    "metadata": {
+      "title": "Lumeria Skin, At-Home Skin Tracker & Longitudinal Skin Monitoring Device",
+      "description": "Lumeria is an at-home skin tracker and longitudinal skin monitoring device that fuses the multispectral imaging clinics use with AI to track your skin over time and connect you with dermatologists.",
+      "sourceURL": "https://lumeria.skin",
+      "statusCode": 200,
+      "url": "https://lumeria.com/"
+    }
+  },
+  "https://www.maingen.com/": {
+    "url": "https://www.maingen.com/",
+    "title": "Researching Industrial Deployment",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 86369,
+    "metadata": {
+      "title": "Researching Industrial Deployment",
+      "description": "Models safely running critical infrastructure. Research across energy, factories, and operations.",
+      "sourceURL": "https://www.maingen.com/",
+      "statusCode": 200,
+      "url": "https://www.maingen.com/"
+    }
+  },
+  "https://maxxwell.dev": {
+    "url": "https://maxxwell.dev",
+    "title": "Maxxwell by Rindler: Claude Code and Codex side by side",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 64589,
+    "metadata": {
+      "title": "Maxxwell by Rindler: Claude Code and Codex side by side",
+      "description": "Maxxwell is a desktop app for running Claude Code and Codex sessions side by side on your own machine. Free. You pay your model provider directly.",
+      "sourceURL": "https://maxxwell.dev",
+      "statusCode": 200,
+      "url": "https://maxxwell.dev/"
+    }
+  },
+  "https://meetriver.com/": {
+    "url": "https://meetriver.com/",
+    "title": "River: AI Writing Workspace",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 387124,
+    "metadata": {
+      "title": "River: AI Writing Workspace",
+      "description": "From the first question to the finished book. Research, draft, edit, and publish with AI that works on the page beside you.",
+      "sourceURL": "https://meetriver.com/",
+      "statusCode": 200,
+      "url": "https://meetriver.com/"
+    }
+  },
+  "https://www.mochi.tv/": {
+    "url": "https://www.mochi.tv/",
+    "title": "Mochi: Watch & Create Anime",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 426768,
+    "metadata": {
+      "title": "Mochi: Watch & Create Anime",
+      "description": "Anime you wish existed",
+      "sourceURL": "https://www.mochi.tv/",
+      "statusCode": 200,
+      "url": "https://www.mochi.tv/"
+    }
+  },
+  "https://mosaic.inc": {
+    "url": "https://mosaic.inc",
+    "title": "Mosaic",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 16929,
+    "metadata": {
+      "title": "Mosaic",
+      "description": "Mosaic puts every AI coding session your team runs — Claude Code, Codex, Cursor, and 11 more — into one shared, read-only drive.",
+      "sourceURL": "https://mosaic.inc",
+      "statusCode": 200,
+      "url": "https://mosaic.inc/"
+    }
+  },
+  "https://movingatoms.ai/": {
+    "url": "https://movingatoms.ai/",
+    "title": "AI Scan to BIM: Point Cloud to Revit in 48 Hours | Moving Atoms",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 226180,
+    "metadata": {
+      "title": "AI Scan to BIM: Point Cloud to Revit in 48 Hours | Moving Atoms",
+      "description": "AI scan to BIM for any laser scan: upload a point cloud and get a native Revit model with parametric families, plus IFC and DWG, within 48 hours.",
+      "sourceURL": "https://movingatoms.ai/",
+      "statusCode": 200,
+      "url": "https://movingatoms.ai/"
+    }
+  },
+  "https://munito.ai": {
+    "url": "https://munito.ai",
+    "title": "EU LLM inference API · Open models · Munito AI",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 634022,
+    "metadata": {
+      "title": "EU LLM inference API · Open models · Munito AI",
+      "description": "Munito AI is an open-model AI cloud for Europe, private by default. Keep inference and storage in the EU.",
+      "sourceURL": "https://munito.ai",
+      "statusCode": 200,
+      "url": "https://munito.ai/"
+    }
+  },
+  "https://native.no/": {
+    "url": "https://native.no/",
+    "title": "Native | All-in-One Marketing Service for Growing Businesses",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 743201,
+    "metadata": {
+      "title": "Native | All-in-One Marketing Service for Growing Businesses",
+      "description": "We'll help structure your marketing, do social media, run ads, write blogs, send newsletters, and reply to customers in one done-for-you inbox.",
+      "sourceURL": "https://native.no/",
+      "statusCode": 200,
+      "url": "https://native.no/"
+    }
+  },
+  "https://ndea.com": {
+    "url": "https://ndea.com",
+    "title": "Ndea",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 10238,
+    "metadata": {
+      "title": "Ndea",
+      "description": "An intelligence science lab.",
+      "sourceURL": "https://ndea.com",
+      "statusCode": 200,
+      "url": "https://ndea.com/"
+    }
+  },
+  "https://nebusec.ai": {
+    "url": "https://nebusec.ai",
+    "title": "NebuSec | AI Security for Code and Cloud",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 325159,
+    "metadata": {
+      "title": "NebuSec | AI Security for Code and Cloud",
+      "description": "NebuSec builds Nebu, an AI security platform for continuous code and cloud protection, backed by researchers who find zero-days in Chrome and Linux.",
+      "sourceURL": "https://nebusec.ai",
+      "statusCode": 200,
+      "url": "https://nebusec.ai/"
+    }
+  },
+  "https://omanta.com/": {
+    "url": "https://omanta.com/",
+    "title": "Omanta | A research lab for one.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 207268,
+    "metadata": {
+      "title": "Omanta | A research lab for one.",
+      "description": "A personal research lab built around your biology, your options, and what comes next.",
+      "sourceURL": "https://omanta.com/",
+      "statusCode": 200,
+      "url": "https://omanta.com/"
+    }
+  },
+  "https://onetriangle.ai/": {
+    "url": "https://onetriangle.ai/",
+    "title": "OneTriangle | Inference optimized from KV cache transfer",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 111211,
+    "metadata": {
+      "title": "OneTriangle | Inference optimized from KV cache transfer",
+      "description": "OneTriangle optimizes multi-model inference by transferring KV cache between models, cutting redundant prefill cost.",
+      "sourceURL": "https://onetriangle.ai/",
+      "statusCode": 200,
+      "url": "https://onetriangle.ai/"
+    }
+  },
+  "https://ooakdata.com/": {
+    "url": "https://ooakdata.com/",
+    "title": "OOAK: Teaching AI agents how real work gets done",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 104165,
+    "metadata": {
+      "title": "OOAK: Teaching AI agents how real work gets done",
+      "description": "OOAK turns real company workflows into training environments for frontier labs. Licensed from real companies, anonymized in-house, built for AI agent training.",
+      "sourceURL": "https://ooakdata.com/",
+      "statusCode": 200,
+      "url": "https://ooakdata.com/"
+    }
+  },
+  "https://www.openrelay.inc": {
+    "url": "https://www.openrelay.inc",
+    "title": "OpenRelay: Inference, Compute and Execution",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 323920,
+    "metadata": {
+      "title": "OpenRelay: Inference, Compute and Execution",
+      "description": "Inference APIs, dedicated endpoints, GPU VMs, agent Sandboxes and flat-rate GitHub Actions runners on one account.",
+      "sourceURL": "https://www.openrelay.inc",
+      "statusCode": 200,
+      "url": "https://openrelay.inc/"
+    }
+  },
+  "https://orchestra.ai/": {
+    "url": "https://orchestra.ai/",
+    "title": "The performance layer for enterprise AI · Orchestra",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 224901,
+    "metadata": {
+      "title": "The performance layer for enterprise AI · Orchestra",
+      "description": "Orchestra is the performance layer for enterprise AI. We measure every AI workload in your environment against the business result it delivers, then help you put spend where it performs and own your intelligence.",
+      "sourceURL": "https://orchestra.ai/",
+      "statusCode": 200,
+      "url": "https://orchestra.ai/"
+    }
+  },
+  "https://origin.bio/": {
+    "url": "https://origin.bio/",
+    "title": "What if · Origin Bio",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 473642,
+    "metadata": {
+      "title": "What if · Origin Bio",
+      "description": "What if we made as many cancer drugs next year as we have in the last decade?, Origin Spatial predicted gene expression workspace",
+      "sourceURL": "https://origin.bio/",
+      "statusCode": 200,
+      "url": "https://origin.bio/"
+    }
+  },
+  "https://www.oroagents.com": {
+    "url": "https://www.oroagents.com",
+    "title": "ORO AI | Applied AI research lab",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 463715,
+    "metadata": {
+      "title": "ORO AI | Applied AI research lab",
+      "description": "ORO builds high-fidelity simulation environments grounded in real data to teach AI the tacit knowledge required to run safe and profitable autonomous businesses.",
+      "sourceURL": "https://www.oroagents.com",
+      "statusCode": 200,
+      "url": "https://oroagents.com/"
+    }
+  },
+  "https://os3robotics.com/": {
+    "url": "https://os3robotics.com/",
+    "title": "OS3 · US-built robots and video-trained intelligence",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 45267,
+    "metadata": {
+      "title": "OS3 · US-built robots and video-trained intelligence",
+      "description": "OS3 builds HALE 1.0, a bimanual mobile robot. Its first application is hospitality laundry, and partners build other applications on the same platform.",
+      "sourceURL": "https://os3robotics.com/",
+      "statusCode": 200,
+      "url": "https://os3robotics.com/"
+    }
+  },
+  "https://palettelabs.com/": {
+    "url": "https://palettelabs.com/",
+    "title": "Generative models for the creative and physical worlds | Palette",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 163221,
+    "metadata": {
+      "title": "Generative models for the creative and physical worlds | Palette",
+      "description": "One model family, every medium. Palette trains and deploys generative models for marketing, film, and hardware teams.",
+      "sourceURL": "https://palettelabs.com/",
+      "statusCode": 200,
+      "url": "https://palettelabs.com/"
+    }
+  },
+  "https://palisade.run": {
+    "url": "https://palisade.run",
+    "title": "Palisade | Agents that work in the software you already use",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 29345,
+    "metadata": {
+      "title": "Palisade | Agents that work in the software you already use",
+      "description": "Hand off work your team does on a computer. Palisade sets up and manages agents that each get their own cloud computer and work in the apps you already use.",
+      "sourceURL": "https://palisade.run",
+      "statusCode": 200,
+      "url": "https://www.palisade.run/"
+    }
+  },
+  "https://pango.ai/": {
+    "url": "https://pango.ai/",
+    "title": "Pango · Shipping, tracking and returns",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 241129,
+    "metadata": {
+      "title": "Pango · Shipping, tracking and returns",
+      "description": "Give your teams the AI agents they need to ship, track and return every order.",
+      "sourceURL": "https://pango.ai/",
+      "statusCode": 200,
+      "url": "https://pango.ai/"
+    }
+  },
+  "https://perceptronml.com": {
+    "url": "https://perceptronml.com",
+    "title": "Perceptron ML (YC S26)",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 36592,
+    "metadata": {
+      "title": "Perceptron ML (YC S26)",
+      "description": "AI software built for law firms. We design and build bespoke systems, trained on your matters, deployed in your environment, grounded in verified sources.",
+      "sourceURL": "https://perceptronml.com",
+      "statusCode": 200,
+      "url": "https://perceptronml.com/"
+    }
+  },
+  "https://perfectbit.ai": {
+    "url": "https://perfectbit.ai",
+    "title": "perfectbit.ai — robotics, San Francisco",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 24099,
+    "metadata": {
+      "title": "perfectbit.ai — robotics, San Francisco",
+      "description": "We're building policies for robots that do real work. Early, San Francisco, hiring across research, hardware, deployment and go-to-market.",
+      "sourceURL": "https://perfectbit.ai",
+      "statusCode": 200,
+      "url": "https://perfectbit.ai/"
+    }
+  },
+  "https://petrarch.co/": {
+    "url": "https://petrarch.co/",
+    "title": "Petrarch Homepage",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 22445,
+    "metadata": {
+      "title": "Petrarch Homepage",
+      "description": "Petrarch sources rights-cleared industrial data and builds long-horizon tasks in stateful environments for AI labs.",
+      "sourceURL": "https://petrarch.co/",
+      "statusCode": 200,
+      "url": "https://petrarch.co/"
+    }
+  },
+  "https://pirislabs.io/": {
+    "url": "https://pirislabs.io/",
+    "title": "Piris Labs | The networking layer for AI",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 21343,
+    "metadata": {
+      "title": "Piris Labs | The networking layer for AI",
+      "description": "Piris Labs builds a composable networking stack, from optical interconnects to the inference software that runs and improves AI agents.",
+      "sourceURL": "https://pirislabs.io/",
+      "statusCode": 200,
+      "url": "https://pirislabs.io/"
+    }
+  },
+  "https://ploid.com": {
+    "url": "https://ploid.com",
+    "title": "Ploid — The infrastructure for data and intelligence on humanity",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 152095,
+    "metadata": {
+      "title": "Ploid — The infrastructure for data and intelligence on humanity",
+      "description": "Ploid researches people and companies across the open web, so your agents can find, verify, and reach anyone with one API call., Agents will need to understand people. Explore open roles at Ploid.",
+      "sourceURL": "https://ploid.com",
+      "statusCode": 200,
+      "url": "https://ploid.com/"
+    }
+  },
+  "https://plyxl.com/": {
+    "url": "https://plyxl.com/",
+    "title": "Plyxl | Custom AI-Native ERPs for Manufacturers",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 306518,
+    "metadata": {
+      "title": "Plyxl | Custom AI-Native ERPs for Manufacturers",
+      "description": "Custom AI-native ERPs for manufacturers, with no implementation fee. Plyxl builds one system around how you work. Pay monthly only if you keep it.",
+      "sourceURL": "https://plyxl.com/",
+      "statusCode": 200,
+      "url": "https://plyxl.com/"
+    }
+  },
+  "https://www.pomerado.ai": {
+    "url": "https://www.pomerado.ai",
+    "title": "Pomerado: Connect agents to any website",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 261330,
+    "metadata": {
+      "title": "Pomerado: Connect agents to any website",
+      "description": "Turn any website into an API / MCP in minutes. Faster and more reliable than browser agents. Open source.",
+      "sourceURL": "https://www.pomerado.ai",
+      "statusCode": 200,
+      "url": "https://pomerado.ai/"
+    }
+  },
+  "https://pops.fyi": {
+    "url": "https://pops.fyi",
+    "title": "404: NOT_FOUND",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 9013,
+    "metadata": {
+      "title": "404: NOT_FOUND",
+      "sourceURL": "https://pops.fyi",
+      "statusCode": 404,
+      "url": "https://pops.fyi/"
+    }
+  },
+  "https://primordiant.com": {
+    "url": "https://primordiant.com",
+    "title": "Primordiant",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 85805,
+    "metadata": {
+      "title": "Primordiant",
+      "description": "Primordiant builds Embodied Scientific Intelligence: general-purpose robotic experimentalists that observe, hypothesize, and run experiments in the real world.",
+      "sourceURL": "https://primordiant.com",
+      "statusCode": 200,
+      "url": "https://www.primordiant.com/"
+    }
+  },
+  "https://princeps.dev": {
+    "url": "https://princeps.dev",
+    "title": "Princeps",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 2559,
+    "metadata": {
+      "title": "Princeps",
+      "sourceURL": "https://princeps.dev",
+      "statusCode": 200,
+      "url": "https://princeps.dev/"
+    }
+  },
+  "https://quotientlabs.com": {
+    "url": "https://quotientlabs.com",
+    "title": "Fermat's Last Token — Spend less on Claude Code | Quotient Labs",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 38707,
+    "metadata": {
+      "title": "Fermat's Last Token — Spend less on Claude Code | Quotient Labs",
+      "description": "A drop-in plugin from Quotient Labs that cuts Claude Code token spend without sacrificing output quality. Backed by Y Combinator.",
+      "sourceURL": "https://quotientlabs.com",
+      "statusCode": 200,
+      "url": "https://www.quotientlabs.com/"
+    }
+  },
+  "https://ramain.ai": {
+    "url": "https://ramain.ai",
+    "title": "Ramain · An AI employee for every process",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 465328,
+    "metadata": {
+      "title": "Ramain · An AI employee for every process",
+      "description": "Ramain is an AI employee for your processes. Describe the task, teach it once, and it runs in the systems your team already uses.",
+      "sourceURL": "https://ramain.ai",
+      "statusCode": 200,
+      "url": "https://ramain.ai/"
+    }
+  },
+  "https://rapidfolio.com/": {
+    "url": "https://rapidfolio.com/",
+    "title": "Rapidfolio | Back-office automation for fintechs and banks",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 200178,
+    "metadata": {
+      "title": "Rapidfolio | Back-office automation for fintechs and banks",
+      "description": "Rapidfolio runs your KYC, KYB, fraud and dispute reviews as procedures your team owns. Tested before go live, with every step logged. Backed by YC.",
+      "sourceURL": "https://rapidfolio.com/",
+      "statusCode": 200,
+      "url": "https://rapidfolio.com/"
+    }
+  },
+  "https://rational.to": {
+    "url": "https://rational.to",
+    "title": "Rational | AI Employees for Accounting Teams",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 79532,
+    "metadata": {
+      "title": "Rational | AI Employees for Accounting Teams",
+      "description": "End-to-end AI accounting agents that learn your processes and do the work directly in the tools your team already uses.",
+      "sourceURL": "https://rational.to",
+      "statusCode": 200,
+      "url": "https://rational.to/"
+    }
+  },
+  "https://rekursiv.ai": {
+    "url": "https://rekursiv.ai",
+    "title": "rekursiv.ai, Autonomously Create Knowledge",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 104884,
+    "metadata": {
+      "title": "rekursiv.ai, Autonomously Create Knowledge",
+      "description": "rekursiv.ai builds AI Scientists — autonomous systems that form hypotheses, run experiments, and discover new knowledge.",
+      "sourceURL": "https://rekursiv.ai",
+      "statusCode": 200,
+      "url": "https://rekursiv.ai/"
+    }
+  },
+  "https://resineda.com/": {
+    "url": "https://resineda.com/",
+    "title": "Design Your Next PCB with AI | Resin EDA",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 165541,
+    "metadata": {
+      "title": "Design Your Next PCB with AI | Resin EDA",
+      "description": "A new way to design electronics. Describe the circuit and Resin AI does the work: schematic, layout, ERC and DRC, fab package. One workspace, one afternoon.",
+      "sourceURL": "https://resineda.com/",
+      "statusCode": 200,
+      "url": "https://resineda.com/"
+    }
+  },
+  "https://revion.inc": {
+    "url": "https://revion.inc",
+    "title": "Revion",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 32875,
+    "metadata": {
+      "title": "Revion",
+      "description": "Revion is building AI workers fine-tuned for automotive—evolving manual work into autonomous operations that deliver resilience, speed, and growth.",
+      "sourceURL": "https://revion.inc",
+      "statusCode": 200,
+      "url": "https://revion.inc/"
+    }
+  },
+  "https://revnu.com": {
+    "url": "https://revnu.com",
+    "title": "Revnu | Your AI Growth Hire",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 275097,
+    "metadata": {
+      "title": "Revnu | Your AI Growth Hire",
+      "description": "Revnu AI is your AI growth hire. It finds customers, runs email and LinkedIn outreach, manages paid ads, and publishes content for Google and AI search.",
+      "sourceURL": "https://revnu.com",
+      "statusCode": 200,
+      "url": "https://revnu.com/"
+    }
+  },
+  "https://www.risklytics.ai/": {
+    "url": "https://www.risklytics.ai/",
+    "title": "Insurance for Robotics, AI & Software Companies | Risklytics",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 266210,
+    "metadata": {
+      "title": "Insurance for Robotics, AI & Software Companies | Risklytics",
+      "description": "Risklytics is a commercial insurance broker for robotics, AI, software, and hardware companies. You tell us what you build, and a licensed broker places every policy.",
+      "sourceURL": "https://www.risklytics.ai/",
+      "statusCode": 200,
+      "url": "https://www.risklytics.com/"
+    }
+  },
+  "https://robocurve.org": {
+    "url": "https://robocurve.org",
+    "title": "Robocurve — Real-world evaluations of physical AI",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 162069,
+    "metadata": {
+      "title": "Robocurve — Real-world evaluations of physical AI",
+      "description": "Robocurve is a Public Benefit Corporation helping society understand the state of robot intelligence. We build open-source tools and independent benchmarks to evaluate how capable AI models and embodiments are in the real, physical world.",
+      "sourceURL": "https://robocurve.org",
+      "statusCode": 200,
+      "url": "https://robocurve.org/"
+    }
+  },
+  "https://www.rodeorobotics.com/": {
+    "url": "https://www.rodeorobotics.com/",
+    "title": "Rodeo — Robotic fleet maintenance",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 110817,
+    "metadata": {
+      "title": "Rodeo — Robotic fleet maintenance",
+      "description": "Rodeo is a robotic maintenance system that keeps vehicles ready for work and costs under control by automating inspections, diagnostics, and routine maintenance.",
+      "sourceURL": "https://www.rodeorobotics.com/",
+      "statusCode": 200,
+      "url": "https://www.rodeorobotics.com/"
+    }
+  },
+  "https://www.runanywhere.ai/": {
+    "url": "https://www.runanywhere.ai/",
+    "title": "RunAnywhere: inference research at the frontier",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 79168,
+    "metadata": {
+      "title": "RunAnywhere: inference research at the frontier",
+      "description": "Inference research at the frontier. We make frontier open models faster and cheaper on Wally. Our engineers write the kernels and engines that run open models on every chip we touch, from data-center GPUs and AWS Trainium to phones and laptops.",
+      "sourceURL": "https://www.runanywhere.ai/",
+      "statusCode": 200,
+      "url": "https://runanywhere.ai/"
+    }
+  },
+  "https://runpraxis.ai": {
+    "url": "https://runpraxis.ai",
+    "title": "Praxis | AI teammates that run your law firm",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 330044,
+    "metadata": {
+      "title": "Praxis | AI teammates that run your law firm",
+      "description": "AI teammates that run your law firm, from first inquiry to paid invoice. Your lawyers decide, your teammates handle the rest.",
+      "sourceURL": "https://runpraxis.ai",
+      "statusCode": 200,
+      "url": "https://runpraxis.ai/"
+    }
+  },
+  "https://runtime.si/": {
+    "url": "https://runtime.si/",
+    "title": "Runtime",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 6760,
+    "metadata": {
+      "title": "Runtime",
+      "description": "Teaching doesn’t scale. Discovery does.",
+      "sourceURL": "https://runtime.si/",
+      "statusCode": 200,
+      "url": "https://runtime.si/"
+    }
+  },
+  "https://screenpipe.com": {
+    "url": "https://screenpipe.com",
+    "title": "Screenpipe | AI memory and workflow discovery",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 390345,
+    "metadata": {
+      "title": "Screenpipe | AI memory and workflow discovery",
+      "description": "Turn daily work into searchable AI memory. Discover recurring workflows, document the steps, and find opportunities to automate across your apps.",
+      "sourceURL": "https://screenpipe.com",
+      "statusCode": 200,
+      "url": "https://screenpipe.com/"
+    }
+  },
+  "https://sentient-os.ai": {
+    "url": "https://sentient-os.ai",
+    "title": "Sentient OS | Computer use that already knows you",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 332574,
+    "metadata": {
+      "title": "Sentient OS | Computer use that already knows you",
+      "description": "On-device AI that understands your entire life overnight. Sentient picks up tasks on your computer with its own cursor. And drafts replies in your voice in two taps.",
+      "sourceURL": "https://sentient-os.ai",
+      "statusCode": 200,
+      "url": "https://sentient-os.ai/"
+    }
+  },
+  "https://servo7.com": {
+    "url": "https://servo7.com",
+    "title": "Servo7 | Home",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 32315,
+    "metadata": {
+      "title": "Servo7 | Home",
+      "description": "Servo7 builds container unloading robots. Loose-loaded containers unloaded in under 2.5 hours, deployed at your dock door with only 45 minutes set-up time.",
+      "sourceURL": "https://servo7.com",
+      "statusCode": 200,
+      "url": "https://servo7.com/"
+    }
+  },
+  "https://shepherdrobotics.ai/": {
+    "url": "https://shepherdrobotics.ai/",
+    "title": "Shepherd Robotics — Robots for data centers and manufacturing",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 26249,
+    "metadata": {
+      "title": "Shepherd Robotics — Robots for data centers and manufacturing",
+      "description": "Robots for data centers and electrical equipment manufacturing, including switchgear, control panels, cable assemblies, and wire harnesses. Hardware, AI, and integration from one team.",
+      "sourceURL": "https://shepherdrobotics.ai/",
+      "statusCode": 200,
+      "url": "https://shepherdrobotics.ai/"
+    }
+  },
+  "https://shofo.ai/": {
+    "url": "https://shofo.ai/",
+    "title": "Shofo — Petabytes of multimodal data",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 21151,
+    "metadata": {
+      "title": "Shofo — Petabytes of multimodal data",
+      "description": "Proprietary multimodal training data for labs. Explore computer use, talking head, speech and audio, video games, and expert work.",
+      "sourceURL": "https://shofo.ai/",
+      "statusCode": 200,
+      "url": "https://www.shofo.ai/"
+    }
+  },
+  "https://simantic.com": {
+    "url": "https://simantic.com",
+    "title": "Simantic | Firmware Emulator for Embedded Systems",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 23008,
+    "metadata": {
+      "title": "Simantic | Firmware Emulator for Embedded Systems",
+      "description": "Run compiled firmware in CI on simulated STM32, ESP32 and Nordic chips. Catch Zephyr deadlocks and GPIO bugs before you merge.",
+      "sourceURL": "https://simantic.com",
+      "statusCode": 200,
+      "url": "https://simantic.com/"
+    }
+  },
+  "https://simulithic.com": {
+    "url": "https://simulithic.com",
+    "title": "Simulithic",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 1058092,
+    "metadata": {
+      "title": "Simulithic",
+      "description": "AI agents map every journey in your app, test them on every pull request, and watch production. Know what broke, on which device, before you merge.",
+      "sourceURL": "https://simulithic.com",
+      "statusCode": 200,
+      "url": "https://www.simulithic.com/"
+    }
+  },
+  "https://sintem.co": {
+    "url": "https://sintem.co",
+    "title": "Raven",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 79404,
+    "metadata": {
+      "title": "Raven",
+      "description": "Raven. A new phone rebuilt around agents. More done. Less time on screen.",
+      "sourceURL": "https://sintem.co",
+      "statusCode": 200,
+      "url": "https://ravenphone.com/"
+    }
+  },
+  "https://sintropix.com/": {
+    "url": "https://sintropix.com/",
+    "title": "Sintropix | Accounting and taxes across borders",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 124589,
+    "metadata": {
+      "title": "Sintropix | Accounting and taxes across borders",
+      "description": "Sintropix handles your accounting and taxes across countries, with a built-in financial system of record to run your business.",
+      "sourceURL": "https://sintropix.com/",
+      "statusCode": 200,
+      "url": "https://sintropix.com/"
+    }
+  },
+  "https://skymerse.com": {
+    "url": "https://skymerse.com",
+    "title": "Skymerse | plan less, fly more",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 76057,
+    "metadata": {
+      "title": "Skymerse | plan less, fly more",
+      "description": "Skymerse automates flight planning and OCC operations. Automated platform processing NOTAMs, weather, and aeronautical data for airlines.",
+      "sourceURL": "https://skymerse.com",
+      "statusCode": 200,
+      "url": "https://www.skymerse.com/"
+    }
+  },
+  "https://sona8.com": {
+    "url": "https://sona8.com",
+    "title": "Sona8: AI voice interviews with your whole organisation",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 773337,
+    "metadata": {
+      "title": "Sona8: AI voice interviews with your whole organisation",
+      "description": "Sona8 runs AI voice interviews with your whole organisation, by phone or browser, in each person's language. You see the themes and the words behind them.",
+      "sourceURL": "https://sona8.com",
+      "statusCode": 200,
+      "url": "https://sona8.com/"
+    }
+  },
+  "https://superlog.sh/": {
+    "url": "https://superlog.sh/",
+    "title": "Superlog — Find the production issues your alerts miss",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 44156,
+    "metadata": {
+      "title": "Superlog — Find the production issues your alerts miss",
+      "description": "Superlog scans your logs, finds the production issues your alerts miss, and posts each to Slack with its impact, root cause, and a suggested fix.",
+      "sourceURL": "https://superlog.sh/",
+      "statusCode": 200,
+      "url": "https://superlog.sh/"
+    }
+  },
+  "https://talentpluto.com": {
+    "url": "https://talentpluto.com",
+    "title": "Talentpluto | The agent for your career",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 717039,
+    "metadata": {
+      "title": "Talentpluto | The agent for your career",
+      "description": "Pluto is an AI voice agent that learns your story in 10 minutes and makes you discoverable to the right people and AI agents.",
+      "sourceURL": "https://talentpluto.com",
+      "statusCode": 200,
+      "url": "https://talentpluto.com/"
+    }
+  },
+  "https://talkingcomputers.ai": {
+    "url": "https://talkingcomputers.ai",
+    "title": "Talking Computers",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 6988,
+    "metadata": {
+      "title": "Talking Computers",
+      "description": "Interaction models for voice agents",
+      "sourceURL": "https://talkingcomputers.ai",
+      "statusCode": 200,
+      "url": "https://talkingcomputers.ai/"
+    }
+  },
+  "https://www.talos-us.com/": {
+    "url": "https://www.talos-us.com/",
+    "title": "Talos",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 47674,
+    "metadata": {
+      "title": "Talos",
+      "description": "Talos sensors and software monitor turbines, pumps, poles, transformers, and other equipment, alerting your team when equipment behavior changes.",
+      "sourceURL": "https://www.talos-us.com/",
+      "statusCode": 200,
+      "url": "https://www.talos-us.com/"
+    }
+  },
+  "https://www.tensortest.com": {
+    "url": "https://www.tensortest.com",
+    "title": "TensorTest (Tensor Test) | AI training data, evals, and RL environments",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 17942,
+    "metadata": {
+      "title": "TensorTest (Tensor Test) | AI training data, evals, and RL environments",
+      "description": "TensorTest (Tensor Test, YC W26, Ritivel Labs) builds AI training data, evals, and RL environments for AI labs, robotics companies, and enterprises.",
+      "sourceURL": "https://www.tensortest.com",
+      "statusCode": 200,
+      "url": "https://tensortest.com/"
+    }
+  },
+  "https://theagenticdatacompany.com": {
+    "url": "https://theagenticdatacompany.com",
+    "title": "The Agentic Data Company",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 58048,
+    "metadata": {
+      "title": "The Agentic Data Company",
+      "description": "Conversational data at frontier scale for the labs training the next era of speech models.",
+      "sourceURL": "https://theagenticdatacompany.com",
+      "statusCode": 200,
+      "url": "https://theagenticdatacompany.com/"
+    }
+  },
+  "https://thebillow.ai/": {
+    "url": "https://thebillow.ai/",
+    "title": "AI Accounting Firm for Bookkeeping & Monthly Close | Billow",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 219598,
+    "metadata": {
+      "title": "AI Accounting Firm for Bookkeeping & Monthly Close | Billow",
+      "description": "Billow is an AI-native accounting firm. We handle bookkeeping, reconciliations, and month-end close in NetSuite, QuickBooks, or Dynamics 365 with CPA oversight.",
+      "sourceURL": "https://thebillow.ai/",
+      "statusCode": 200,
+      "url": "https://thebillow.ai/"
+    }
+  },
+  "https://touchmark.ai": {
+    "url": "https://touchmark.ai",
+    "title": "Touchmark | Market for AI model inference",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 189776,
+    "metadata": {
+      "title": "Touchmark | Market for AI model inference",
+      "description": "The world runs on inference. Touchmark is the market for reserving it.",
+      "sourceURL": "https://touchmark.ai",
+      "statusCode": 200,
+      "url": "https://touchmark.ai/"
+    }
+  },
+  "https://toven.ai": {
+    "url": "https://toven.ai",
+    "title": "Toven AI | Institutional Compliance Intelligence",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 109892,
+    "metadata": {
+      "title": "Toven AI | Institutional Compliance Intelligence",
+      "description": "AI compliance agents and a unified investigation workspace for institutional markets: comms surveillance, trade surveillance, trade reconstruction, eDiscovery, archiving, case management, Vera & AI integration, horizon scanning, and publication review.",
+      "sourceURL": "https://toven.ai",
+      "statusCode": 200,
+      "url": "https://toven.ai/"
+    }
+  },
+  "https://www.traceforce.ai": {
+    "url": "https://www.traceforce.ai",
+    "title": "Traceforce | AI Security & Control Platform for Devices",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 110028,
+    "metadata": {
+      "title": "Traceforce | AI Security & Control Platform for Devices",
+      "description": "On-device AI security for browser AI, desktop apps and CLI agents. See every AI app and MCP on each device, track every tool call, and set up in 15 minutes.",
+      "sourceURL": "https://www.traceforce.ai",
+      "statusCode": 200,
+      "url": "https://www.traceforce.ai/"
+    }
+  },
+  "https://trydock.ai": {
+    "url": "https://trydock.ai",
+    "title": "Dock: Business agents for every team",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 522179,
+    "metadata": {
+      "title": "Dock: Business agents for every team",
+      "description": "Hire AI agents for business work. Business agents for every team, from sales and support to finance, legal and IT, run by your AI chief of staff.",
+      "sourceURL": "https://trydock.ai",
+      "statusCode": 200,
+      "url": "https://trydock.ai/"
+    }
+  },
+  "https://trystudio.ai": {
+    "url": "https://trystudio.ai",
+    "title": "Studio · Consumer decision simulation for CPG & QSR",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 303675,
+    "metadata": {
+      "title": "Studio · Consumer decision simulation for CPG & QSR",
+      "description": "Studio is a consumer decision simulation platform. Test pricing changes, product launches, and menu updates on a calibrated model of your customers, then see forward-looking KPIs before you commit budget.",
+      "sourceURL": "https://trystudio.ai",
+      "statusCode": 200,
+      "url": "https://www.trystudio.ai/"
+    }
+  },
+  "https://www.usedefinite.com": {
+    "url": "https://www.usedefinite.com",
+    "title": "Octile | The ontology layer for finance",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 381153,
+    "metadata": {
+      "title": "Octile | The ontology layer for finance",
+      "description": "Octile connects finance systems, maps their data and relationships, and gives finance teams one context layer for dashboards, reconciliation, chat, APIs, and agents.",
+      "sourceURL": "https://www.usedefinite.com",
+      "statusCode": 200,
+      "url": "https://www.octile.com/"
+    }
+  },
+  "https://www.useforward.co/": {
+    "url": "https://www.useforward.co/",
+    "title": "Forward | Private credit marketplace for debt advisors",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 240340,
+    "metadata": {
+      "title": "Forward | Private credit marketplace for debt advisors",
+      "description": "Forward is the AI-native marketplace connecting debt advisors with private credit funds whose mandates fit the deal, from first match to close.",
+      "sourceURL": "https://www.useforward.co/",
+      "statusCode": 200,
+      "url": "https://www.useforward.co/"
+    }
+  },
+  "https://usefr.com/": {
+    "url": "https://usefr.com/",
+    "title": "Frontrunner - Put your GTM stack to work.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 244228,
+    "metadata": {
+      "title": "Frontrunner - Put your GTM stack to work.",
+      "description": "AI agents that spot buying signals, reach the right people, and turn intent into revenue.",
+      "sourceURL": "https://usefr.com/",
+      "statusCode": 200,
+      "url": "https://usefr.com/"
+    }
+  },
+  "https://userlens.io": {
+    "url": "https://userlens.io",
+    "title": "Customer Adoption and Retention Engine for PLG | Userlens",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 54437,
+    "metadata": {
+      "title": "Customer Adoption and Retention Engine for PLG | Userlens",
+      "description": "Userlens is a customer adoption and retention engine for product teams. Its adoption agent Lumi turns product data into personal nudges that move adoption.",
+      "sourceURL": "https://userlens.io",
+      "statusCode": 200,
+      "url": "https://userlens.io/"
+    }
+  },
+  "https://www.usesalus.ai/": {
+    "url": "https://www.usesalus.ai/",
+    "title": "Salus — Runtime authorization for AI agents",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 16839,
+    "metadata": {
+      "title": "Salus — Runtime authorization for AI agents",
+      "description": "Salus checks consequential AI agent tool calls against policy and session evidence before your backend executes them.",
+      "sourceURL": "https://www.usesalus.ai/",
+      "statusCode": 200,
+      "url": "https://usesalus.ai/"
+    }
+  },
+  "https://uxduck.com": {
+    "url": "https://uxduck.com",
+    "title": "UXDuck · Ground control station for drone development",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 913946,
+    "metadata": {
+      "title": "UXDuck · Ground control station for drone development",
+      "description": "UXDuck is a ground control station for ArduPilot drone development and flight testing. Simulate, configure, plan and fly in one workspace.",
+      "sourceURL": "https://uxduck.com",
+      "statusCode": 200,
+      "url": "https://uxduck.com/"
+    }
+  },
+  "https://www.verdantapp.com/": {
+    "url": "https://www.verdantapp.com/",
+    "title": "Urban Planning Software for Cities and Counties | Verdant",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 156324,
+    "metadata": {
+      "title": "Urban Planning Software for Cities and Counties | Verdant",
+      "description": "Compare zoning codes, draft text amendments, review plans and track permits from application to final inspection with Verdant for cities and counties.",
+      "sourceURL": "https://www.verdantapp.com/",
+      "statusCode": 200,
+      "url": "https://www.verdantapp.com/"
+    }
+  },
+  "https://veriad.com": {
+    "url": "https://veriad.com",
+    "title": "Veriad: Turn any process into a step-by-step guide. Automatically.",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 523030,
+    "metadata": {
+      "title": "Veriad: Turn any process into a step-by-step guide. Automatically.",
+      "description": "Veriad automatically makes step-by-step guides your team can follow, and runs them for you. Unlimited guides and SOPs for free.",
+      "sourceURL": "https://veriad.com",
+      "statusCode": 200,
+      "url": "https://www.veriad.com/"
+    }
+  },
+  "https://voxelenergy.com/": {
+    "url": "https://voxelenergy.com/",
+    "title": "Voxel Energy",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 848745,
+    "metadata": {
+      "title": "Voxel Energy",
+      "description": "Rapid deployment off-grid data centers",
+      "sourceURL": "https://voxelenergy.com/",
+      "statusCode": 200,
+      "url": "https://www.voxelenergy.com/"
+    }
+  },
+  "https://workers.io": {
+    "url": "https://workers.io",
+    "title": "Workers IO · Simulation environments to verify mission-critical systems",
+    "counts": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "score": 0,
+    "flagged": false,
+    "hidden_findings": 0,
+    "leaked_in_markdown": 0,
+    "findings": [],
+    "status": "ok",
+    "html_bytes": 332256,
+    "metadata": {
+      "title": "Workers IO · Simulation environments to verify mission-critical systems",
+      "description": "Workers IO runs millions of simulated production scenarios to help teams verify the performance and correctness properties of their systems.",
+      "sourceURL": "https://workers.io",
+      "statusCode": 200,
+      "url": "https://workers.io/"
+    }
+  }
+}

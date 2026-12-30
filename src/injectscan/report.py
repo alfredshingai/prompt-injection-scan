@@ -6,6 +6,12 @@ from datetime import datetime, timezone
 from urllib.parse import urlparse
 
 SEVERITIES = ("critical", "high", "medium", "low")
+GRADE = {"critical", "high"}
+HIDDEN_CONTEXTS = {"hidden-dom", "non-rendered", "comment", "attribute", "unicode"}
+
+
+def _is_hidden_grade(finding: dict) -> bool:
+    return finding.get("severity") in GRADE and finding.get("context") in HIDDEN_CONTEXTS
 
 
 def domain_of(url: str) -> str:
@@ -26,8 +32,19 @@ def scan_meta(results: dict[str, dict]) -> dict:
         "errors": len(errors),
         "flagged": len(flagged),
         "totals": totals,
-        "hidden_pages": sum(1 for r in pages if r.get("hidden_findings", 0) > 0),
-        "leaked_pages": sum(1 for r in pages if r.get("leaked_in_markdown", 0) > 0),
+        "hidden_any_pages": sum(
+            1
+            for r in pages
+            if any(f.get("context") in HIDDEN_CONTEXTS for f in r.get("findings", []))
+        ),
+        "hidden_pages": sum(
+            1 for r in pages if any(_is_hidden_grade(f) for f in r.get("findings", []))
+        ),
+        "leaked_pages": sum(
+            1
+            for r in pages
+            if any(_is_hidden_grade(f) and f.get("leaked_in_markdown") for f in r.get("findings", []))
+        ),
         "visible_pages": sum(
             1 for r in pages if any(f["context"] == "visible" for f in r.get("findings", []))
         ),
@@ -53,8 +70,9 @@ def render_report(results: dict[str, dict], meta: dict) -> str:
     lines.append("| --- | ---: |")
     lines.append(f"| pages scanned | {meta['scanned']} |")
     lines.append(f"| pages with an instruction aimed at AI (crit/high) | {meta['flagged']} |")
-    lines.append(f"| pages with hidden-only instructions | {meta['hidden_pages']} |")
-    lines.append(f"| pages where hidden text reached the LLM markdown | {meta['leaked_pages']} |")
+    lines.append(f"| pages with hidden text of any kind | {meta['hidden_any_pages']} |")
+    lines.append(f"| pages with hidden instructions (critical/high) | {meta['hidden_pages']} |")
+    lines.append(f"| pages where hidden instructions reached the LLM markdown | {meta['leaked_pages']} |")
     lines.append(f"| pages with visible, human-readable instructions | {meta['visible_pages']} |")
     for level in SEVERITIES:
         lines.append(f"| {level} findings | {meta['totals'][level]} |")
